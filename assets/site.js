@@ -14,7 +14,7 @@
     "Kontakt": ["Contact", "Contact"],
     "Karate · Kumite −60 kg · Schweizer Nationalkader": ["Karate · Kumite −60 kg · Swiss National Team", "Karaté · Kumité −60 kg · Équipe nationale suisse"],
     "Präzision statt Kraft.": ["Precision over power.", "La précision avant la force."],
-    "Ich bin Eric, Karateka aus Sisseln. Viertelfinal an der Europameisterschaft 2026, Nummer 52 der Welt. Mein nächstes Ziel: <b>die Top 32</b>.": ["I’m Eric, a karateka from Sisseln. Quarter-finalist at the 2026 European Championships, world number 52. My next goal: <b>the top 32</b>.", "Je suis Eric, karatéka de Sisseln. Quart de finale aux Championnats d’Europe 2026, numéro 52 mondial. Mon prochain objectif : <b>le top 32</b>."],
+    "Ich bin Eric, Karateka aus Sisseln. Viertelfinal an der Europameisterschaft 2026, Nummer 51 der Welt. Mein nächstes Ziel: <b>die Top 32</b>.": ["I’m Eric, a karateka from Sisseln. Quarter-finalist at the 2026 European Championships, world number 51. My next goal: <b>the top 32</b>.", "Je suis Eric, karatéka de Sisseln. Quart de finale aux Championnats d’Europe 2026, numéro 51 mondial. Mon prochain objectif : <b>le top 32</b>."],
     "Highlights ansehen": ["See the highlights", "Voir les temps forts"],
     "Partner werden": ["Become a partner", "Devenir partenaire"],
     "Film": ["Film", "Film"],
@@ -125,12 +125,12 @@
     "Vorheriges Foto": ["Previous photo", "Photo précédente"],
     "Nächstes Foto": ["Next photo", "Photo suivante"],
     "Weltrangliste": ["World ranking", "Classement mondial"],
-    "Platz 52. Und weiter nach oben.": ["No. 52. And still climbing.", "52<sup>e</sup> place. Et ce n’est pas fini."],
+    "Platz 51. Und weiter nach oben.": ["No. 51. And still climbing.", "51<sup>e</sup> place. Et ce n’est pas fini."],
     "Die WKF-Rangliste zählt die Resultate der letzten zwei Jahre. 2026 habe ich bei der Elite so viele Punkte geholt wie in keiner Saison zuvor.": ["The WKF ranking counts results from the last two years. In 2026 I scored more senior points than in any season before.", "Le classement WKF tient compte des résultats des deux dernières années. En 2026, j’ai récolté chez les seniors plus de points que lors de n’importe quelle saison précédente."],
     "Elite Kumite −60 kg": ["Senior kumite −60 kg", "Kumité seniors −60 kg"],
     "Position in der Weltrangliste, Platz 1 bis 100": ["World ranking position, places 1 to 100", "Position au classement mondial, places 1 à 100"],
     "Ziel: Top 32": ["Goal: top 32", "Objectif : top 32"],
-    "Heute: Nr. 52": ["Today: No. 52", "Aujourd’hui : n° 52"],
+    "Heute: Nr. 51": ["Today: No. 51", "Aujourd’hui : n° 51"],
     "Punkte 2026 nach Turnier": ["2026 points by tournament", "Points 2026 par tournoi"],
     "Aktuell gewertete Weltranglistenpunkte": ["World ranking points currently counting", "Points actuellement pris en compte au classement mondial"],
     "Frankfurt (GER), Europameisterschaft": ["Frankfurt (GER), European Championships", "Francfort (GER), Championnats d’Europe"],
@@ -600,7 +600,7 @@
     "Wohnort": ["Lives in", "Domicile"],
     "Kader": ["Squad", "Cadre"],
     "Schweizer Nationalkader": ["Swiss National Team", "Équipe nationale suisse"],
-    "Nr. 52 der Welt": ["No. 52 in the world", "N° 52 mondial"],
+    "Nr. 51 der Welt": ["No. 51 in the world", "N° 51 mondial"],
     "Erster Verein": ["First club", "Premier club"],
     "Karate seit": ["Karate since", "Karaté depuis"],
     "2009, mit sechs Jahren": ["2009, aged six", "2009, à six ans"],
@@ -689,7 +689,7 @@
     mailBody: { de: "Hallo Eric\n\nIch möchte deinem Gönnerclub beitreten: {t}.\n\nName:\nAdresse:\n\nLiebe Grüsse", en: "Hi Eric\n\nI’d like to join your supporters’ club: {t}.\n\nName:\nAddress:\n\nBest regards", fr: "Bonjour Eric\n\nJe souhaite rejoindre votre club des supporters : {t}.\n\nNom :\nAdresse :\n\nMeilleures salutations" },
     copied: { de: "Kopiert", en: "Copied", fr: "Copié" },
     selected: { de: "Markiert", en: "Selected", fr: "Sélectionné" },
-    desc: { de: "Eric Timmer, Karateka aus Sisseln (AG). Schweizer Nationalkader, Kumite −60 kg, Nummer 52 der WKF-Weltrangliste.", en: "Eric Timmer, karateka from Sisseln, Switzerland. Swiss National Team, kumite −60 kg, number 52 in the WKF world ranking.", fr: "Eric Timmer, karatéka de Sisseln (AG). Équipe nationale suisse, kumité −60 kg, numéro 52 du classement mondial WKF." }
+    desc: { de: "Eric Timmer, Karateka aus Sisseln (AG). Schweizer Nationalkader, Kumite −60 kg, Nummer 51 der WKF-Weltrangliste.", en: "Eric Timmer, karateka from Sisseln, Switzerland. Swiss National Team, kumite −60 kg, number 51 in the WKF world ranking.", fr: "Eric Timmer, karatéka de Sisseln (AG). Équipe nationale suisse, kumité −60 kg, numéro 51 du classement mondial WKF." }
   };
   var LANGS = ['de', 'en', 'fr'], lang = 'de';
   var i18nText = [], i18nAttr = [];
@@ -730,10 +730,10 @@
     });
   }
 
-  /* Weltrang-Marker: läuft beim Einblenden von 100 auf 52 */
+  /* Weltrang-Marker: läuft beim Einblenden von 100 auf 51 */
   var me = document.getElementById('me'), tb = document.getElementById('trackbox');
   if (!reduce && tb && me && tb.classList.contains('pre')) { me.style.transition = 'none'; me.style.left = '98%'; void me.offsetWidth; me.style.transition = ''; }
-  function onReveal(el) { if (tb && me && el === tb) me.style.left = '52%'; }
+  function onReveal(el) { if (tb && me && el === tb) me.style.left = '51%'; }
 
   /* Scroll: Panel-Zoom + Statement aufleuchten */
   var panel = document.getElementById('panel');
