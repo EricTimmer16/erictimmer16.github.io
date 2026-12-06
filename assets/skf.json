@@ -1,22 +1,40 @@
 {
  "source": "https://www.karate.ch/nationalkader/athlet/timmer-eric/",
- "club": "HAYABUSA KARATE DO BASEL",
+ "club": "Hayabusa Karate Do Basel",
  "facts": {
   "Disziplin": "KUMITE",
   "Kaderstufe": "Elite",
   "Swiss Olympic Card": "Elite - Bronze",
   "Kaderjahre": "2023 – 2026",
-  "Jahrgang": "2003",
   "Kategorie": "Männer",
-  "Förderpool": "Förderpool C"
+  "Förderpool": "Förderpool C",
+  "Dan-Grad": "1. Dan Shotokan"
  },
  "medals": {
-  "gold": 12,
-  "silver": 4,
-  "bronze": 3,
-  "starts": 20
+  "gold": 0,
+  "silver": 0,
+  "bronze": 0,
+  "starts": 0
  },
  "results": [
+  {
+   "place": 1,
+   "tournament": "SM Sursee",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-10-24"
+  },
+  {
+   "place": 2,
+   "tournament": "SM Sursee",
+   "category": "Team Kumite Elite",
+   "date": "2026-10-24"
+  },
+  {
+   "place": null,
+   "tournament": "K1 Series A Salzburg",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-10-02"
+  },
   {
    "place": 1,
    "tournament": "Swiss Karate League Züri Oberland",
@@ -24,22 +42,40 @@
    "date": "2026-09-05"
   },
   {
-   "place": 1,
-   "tournament": "International Basel Open Masters",
+   "place": null,
+   "tournament": "K1 Series A Guadalajara",
    "category": "Male Kumite -60 Kg",
-   "date": "2026-08-29"
+   "date": "2026-07-16"
   },
   {
    "place": 2,
-   "tournament": "3. Swiss Karate League 2026 – Zürich",
+   "tournament": "Swiss Karate League Zürich (Saalsporthalle)",
    "category": "Male Kumite -60 Kg",
    "date": "2026-06-27"
   },
   {
    "place": 1,
-   "tournament": "2. Swiss Karate League 2026 Neuchâtel à Biel / Bienne",
+   "tournament": "Swiss Karate League Neuchâtel",
    "category": "Male Kumite -60 Kg",
    "date": "2026-05-30"
+  },
+  {
+   "place": null,
+   "tournament": "Elite EM Frankfurt",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-05-20"
+  },
+  {
+   "place": null,
+   "tournament": "K1 Series A La Coruña",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-04-24"
+  },
+  {
+   "place": null,
+   "tournament": "K1 Series A Tbilisi",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-01-09"
   },
   {
    "place": 2,
@@ -48,10 +84,16 @@
    "date": "2025-11-22"
   },
   {
-   "place": 5,
-   "tournament": "15. International Basel Open Masters 2025",
+   "place": null,
+   "tournament": "Karate1 Series A – Kuala Lumpur 2025",
    "category": "Male Kumite -60 Kg",
-   "date": "2025-08-30"
+   "date": "2025-10-03"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Salzburg 2025",
+   "category": "Male Kumite -60 Kg",
+   "date": "2025-09-05"
   },
   {
    "place": 3,
@@ -60,16 +102,46 @@
    "date": "2025-06-14"
   },
   {
+   "place": null,
+   "tournament": "EKF Senior Championships 2025 – Yerevan",
+   "category": "Male Kumite -60 Kg",
+   "date": "2025-05-07"
+  },
+  {
    "place": 1,
    "tournament": "1. Swiss Karate League 2025",
    "category": "Male Kumite -60 Kg",
    "date": "2025-03-22"
   },
   {
+   "place": null,
+   "tournament": "Karate1 Series A – Larnaca 2025",
+   "category": "Male Kumite -60 Kg",
+   "date": "2025-02-14"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Tbilisi 2025",
+   "category": "Male Kumite -60 Kg",
+   "date": "2025-01-10"
+  },
+  {
    "place": 1,
    "tournament": "Schweizermeisterschaften / Championnat suisse 2024",
    "category": "Male Kumite -60 Kg",
    "date": "2024-10-26"
+  },
+  {
+   "place": 5,
+   "tournament": "WKF Cadet, Junior and U21 World Championships 2024 – Venice",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2024-10-09"
+  },
+  {
+   "place": 11,
+   "tournament": "Karate1 Series A – Salzburg 2024",
+   "category": "Male Kumite -60 Kg",
+   "date": "2024-09-13"
   },
   {
    "place": 1,
@@ -79,9 +151,39 @@
   },
   {
    "place": 1,
+   "tournament": "Basel Open Masters 2024",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2024-08-31"
+  },
+  {
+   "place": 7,
+   "tournament": "Basel Open Masters 2024",
+   "category": "Male Kumite -60 Kg",
+   "date": "2024-08-31"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Porec 2024",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2024-06-27"
+  },
+  {
+   "place": 1,
    "tournament": "2. Swiss Karate League 2024 - Burgdorf",
    "category": "Male Kumite -60 Kg",
    "date": "2024-06-15"
+  },
+  {
+   "place": 9,
+   "tournament": "EKF Senior Championships 2024 – Zadar",
+   "category": "Male Kumite -60 Kg",
+   "date": "2024-05-08"
+  },
+  {
+   "place": 1,
+   "tournament": "International Swiss Junior Open 2024",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2024-04-13"
   },
   {
    "place": 1,
@@ -90,72 +192,300 @@
    "date": "2024-03-23"
   },
   {
-   "place": 1,
-   "tournament": "3. Swiss Karate League 2023 - Neuchâtel, Le Landeron",
-   "category": "Kumite Individual Male U21 -60",
-   "date": "2023-09-09"
+   "place": null,
+   "tournament": "Karate1 Series A – Larnaca 2024",
+   "category": "Male Kumite -60 Kg",
+   "date": "2024-02-16"
   },
   {
-   "place": 3,
-   "tournament": "3. Swiss Karate League 2023 - Neuchâtel, Le Landeron",
-   "category": "Kumite Individual Male Seniors -67",
-   "date": "2023-09-09"
+   "place": null,
+   "tournament": "EKF Cadet, Junior & U21 Championships 2024 – Tbilis",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2024-02-09"
   },
   {
-   "place": 1,
-   "tournament": "2. Swiss Karate League 2023 - Burgdorf",
-   "category": "Kumite Individual Male U21 -60",
-   "date": "2023-06-10"
+   "place": null,
+   "tournament": "Karate1 Series A – Athens 2024",
+   "category": "Male Kumite -60 Kg",
+   "date": "2024-01-12"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Venice 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-12-07"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Matosinhos 2023",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-11-24"
+  },
+  {
+   "place": null,
+   "tournament": "World Senior Championships Budapest",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-10-24"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Larnaca 2023",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-09-29"
   },
   {
    "place": 2,
-   "tournament": "2. Swiss Karate League 2023 - Burgdorf",
-   "category": "Kumite Individual Male Seniors -67",
-   "date": "2023-06-10"
-  },
-  {
-   "place": 1,
-   "tournament": "Schweizermeisterschaften / Championnat suisse 2022 - Sursee",
-   "category": "Kumite Individual Male Seniors -60",
-   "date": "2022-11-26"
-  },
-  {
-   "place": 1,
-   "tournament": "Schweizermeisterschaften / Championnat suisse 2022 - Sursee",
-   "category": "Kumite Individual Male U21 -60",
-   "date": "2022-11-26"
-  },
-  {
-   "place": 2,
-   "tournament": "2. Swiss Karate League 2022 - Neuchâtel",
-   "category": "Kumite Individual Male Seniors -67",
-   "date": "2022-09-10"
+   "tournament": "Basel Open Masters 2023",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-09-16"
   },
   {
    "place": 3,
-   "tournament": "2. Swiss Karate League 2022 - Neuchâtel",
-   "category": "Kumite Individual Male U21 -67",
-   "date": "2022-09-10"
+   "tournament": "Basel Open Masters 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-09-16"
+  },
+  {
+   "place": 11,
+   "tournament": "Karate1 Youth League – Porec 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-06-29"
+  },
+  {
+   "place": 1,
+   "tournament": "Austrian Junior Open",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-06-24"
+  },
+  {
+   "place": 2,
+   "tournament": "Eurocup 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-05-20"
+  },
+  {
+   "place": null,
+   "tournament": "Eurocup 2023",
+   "category": "Male Kumite -75 Kg",
+   "date": "2023-05-20"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – A Coruña 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-04-27"
+  },
+  {
+   "place": 1,
+   "tournament": "Rheinland-Pfalz Open 2023 – Krokoyama-Cup",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-04-15"
+  },
+  {
+   "place": null,
+   "tournament": "EKF Senior Championships 2023 – Guadalajara",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-03-22"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Konya 2023",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-03-10"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Fujairah 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-02-23"
+  },
+  {
+   "place": null,
+   "tournament": "EKF Junior, Cadet & U21 Championships 2023 – Larnaca",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-02-03"
+  },
+  {
+   "place": 1,
+   "tournament": "Austrian Karate Championscup 2023",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2023-01-21"
+  },
+  {
+   "place": 9,
+   "tournament": "Karate1 Series A – Athens 2023",
+   "category": "Male Kumite -60 Kg",
+   "date": "2023-01-13"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Jakarta 2022",
+   "category": "Male Kumite -60 Kg",
+   "date": "2022-11-18"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Series A – Kocaeli 2022",
+   "category": "Male Kumite -60 Kg",
+   "date": "2022-09-23"
+  },
+  {
+   "place": 2,
+   "tournament": "Austrian Junior Open 2022",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2022-06-25"
+  },
+  {
+   "place": 5,
+   "tournament": "Austrian Junior Open 2022",
+   "category": "U21 Kumite Male Open",
+   "date": "2022-06-25"
+  },
+  {
+   "place": 5,
+   "tournament": "Eurocup 2022",
+   "category": "U21 Kumite Male -60 Kg",
+   "date": "2022-05-28"
+  },
+  {
+   "place": null,
+   "tournament": "Eurocup 2022",
+   "category": "Male Kumite -75 Kg",
+   "date": "2022-05-28"
+  },
+  {
+   "place": 2,
+   "tournament": "Krokoyama Cup 2022",
+   "category": "Kumite U21 Male -60/-67 Kg Finale",
+   "date": "2022-04-23"
+  },
+  {
+   "place": null,
+   "tournament": "Krokoyama Cup 2022",
+   "category": "Kumite U21 Male -60/-67 Kg",
+   "date": "2022-04-23"
+  },
+  {
+   "place": null,
+   "tournament": "Lion Cup 2021",
+   "category": "U18 Kumite Male -61 Kg",
+   "date": "2021-09-25"
+  },
+  {
+   "place": null,
+   "tournament": "International Banzai Cup Berlin 2021",
+   "category": "U18 Kumite Male -61 Kg",
+   "date": "2021-09-04"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Porec 2021",
+   "category": "U18 Kumite Male -61 Kg",
+   "date": "2021-07-02"
+  },
+  {
+   "place": null,
+   "tournament": "Austrian Karate Championscup 2020",
+   "category": "U18 Kumite Male -61 Kg",
+   "date": "2020-01-18"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Venice-Caorle 2019",
+   "category": "U18 Kumite Male -61 Kg",
+   "date": "2019-12-12"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Umag 2019",
+   "category": "U16 Kumite Male -57 Kg",
+   "date": "2019-07-05"
+  },
+  {
+   "place": null,
+   "tournament": "Austrian Junior Open 2019",
+   "category": "U16 Kumite Male -57 Kg",
+   "date": "2019-06-22"
+  },
+  {
+   "place": 7,
+   "tournament": "Eurocup 2019",
+   "category": "U16 Kumite Male -57 Kg",
+   "date": "2019-05-18"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Limassol 2019",
+   "category": "U16 Kumite Male -57 Kg",
+   "date": "2019-05-03"
+  },
+  {
+   "place": 3,
+   "tournament": "Rheinland-Pfalz Open 2019 – 24. Krokoyama-Cup",
+   "category": "U16 Kumite Male -57 Kg",
+   "date": "2019-04-27"
+  },
+  {
+   "place": 7,
+   "tournament": "Austrian Karate Championscup 2019",
+   "category": "U16 Kumite Male -52 Kg",
+   "date": "2019-01-19"
+  },
+  {
+   "place": null,
+   "tournament": "Karate1 Youth League – Caorle-Venice 2018",
+   "category": "U16 Kumite Male -52 Kg",
+   "date": "2018-12-14"
+  },
+  {
+   "place": null,
+   "tournament": "19-th Euro Grand Prix – Pilsen",
+   "category": "U16 Kumite Male -52 Kg",
+   "date": "2018-10-13"
+  },
+  {
+   "place": 5,
+   "tournament": "Austrian Junior Open 2018",
+   "category": "U16 Kumite Male -52 Kg",
+   "date": "2018-06-23"
+  },
+  {
+   "place": null,
+   "tournament": "Austrian Junior Open 2017",
+   "category": "U14 Kata Male",
+   "date": "2017-06-24"
+  },
+  {
+   "place": null,
+   "tournament": "Austrian Junior Open 2017",
+   "category": "U14 Kumite Male -55 Kg",
+   "date": "2017-06-24"
+  },
+  {
+   "place": null,
+   "tournament": "Austrian Junior Open 2017",
+   "category": "U14 Kumite Male Open",
+   "date": "2017-06-24"
   }
  ],
  "history": [
   {
    "year": 2026,
-   "meta": "KUMITE · Elite · Elite - Bronze"
+   "meta": "KUMITE · Elite · Swiss Olympic Card Elite - Bronze"
   },
   {
    "year": 2025,
-   "meta": "KUMITE · Elite · Elite"
+   "meta": "KUMITE · Elite · Swiss Olympic Card Elite"
   },
   {
    "year": 2024,
-   "meta": "KUMITE · Elite · Elite"
+   "meta": "KUMITE · Elite · Swiss Olympic Card Elite"
   },
   {
    "year": 2023,
-   "meta": "KUMITE · Elite · Elite"
+   "meta": "KUMITE · Elite · Swiss Olympic Card Elite"
   }
  ],
- "dan": "1. Dan Shotokan, SKU",
- "checked": "2026-10-25"
+ "dan": "",
+ "checked": "2026-12-06"
 }
