@@ -254,7 +254,7 @@
     "Impressum.": ["Legal notice.", "Mentions légales."],
     "Verantwortlich für diese Webseite": ["Responsible for this website", "Responsable de ce site"],
     "Eric Timmer<br>4334 Sisseln, Schweiz": ["Eric Timmer<br>4334 Sisseln, Switzerland", "Eric Timmer<br>4334 Sisseln, Suisse"],
-    "E-Mail: <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>": ["Email: <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>", "E-mail : <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>"],
+    "E-Mail: <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>": ["Email: <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>", "E-mail : <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>"],
     "Inhalt": ["Content", "Contenu"],
     "Diese Webseite stellt mich als Sportler vor: meine Resultate, mein Team und meine Partner. Ich erstelle die Inhalte mit Sorgfalt, übernehme aber keine Gewähr für Richtigkeit, Vollständigkeit und Aktualität. Ranglistendaten stammen aus dem WKF-Athletenprofil.": ["This website presents me as an athlete: my results, my team and my partners. I create the content with care, but I do not guarantee that it is correct, complete or up to date. Ranking data comes from the WKF athlete profile.", "Ce site me présente en tant que sportif : mes résultats, mon équipe et mes partenaires. Je crée les contenus avec soin, mais je ne garantis ni leur exactitude, ni leur exhaustivité, ni leur actualité. Les données de classement proviennent du profil d’athlète WKF."],
     "Bilder und Marken": ["Images and trademarks", "Images et marques"],
@@ -267,7 +267,7 @@
     "Besucherstatistik": ["Visitor statistics", "Statistiques de visite"],
     "Um zu sehen, wie viele Leute meine Webseite besuchen, verwende ich GoatCounter (Arp Tech Solutions, Niederlande). Gezählt werden nur aufgerufene Seite, Herkunftsseite, Browser, Bildschirmgrösse und Land. GoatCounter setzt keine Cookies, speichert deine IP-Adresse nicht und erstellt kein Profil von dir. Einzelne Besucher kann ich nicht erkennen.": ["To see how many people visit my website, I use GoatCounter (Arp Tech Solutions, Netherlands). It only records the page viewed, the referring page, browser, screen size and country. GoatCounter sets no cookies, does not store your IP address and does not build a profile of you. I cannot identify individual visitors.", "Pour savoir combien de personnes visitent mon site, j’utilise GoatCounter (Arp Tech Solutions, Pays-Bas). Seuls la page consultée, la page de provenance, le navigateur, la taille d’écran et le pays sont enregistrés. GoatCounter ne dépose aucun cookie, n’enregistre pas votre adresse IP et ne crée aucun profil. Je ne peux pas identifier les visiteurs individuellement."],
     "Verantwortlicher": ["Data controller", "Responsable"],
-    "Eric Timmer, 4334 Sisseln, Schweiz. E-Mail: <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>": ["Eric Timmer, 4334 Sisseln, Switzerland. Email: <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>", "Eric Timmer, 4334 Sisseln, Suisse. E-mail : <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>"],
+    "Eric Timmer, 4334 Sisseln, Schweiz. E-Mail: <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>": ["Eric Timmer, 4334 Sisseln, Switzerland. Email: <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>", "Eric Timmer, 4334 Sisseln, Suisse. E-mail : <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>"],
     "Hosting": ["Hosting", "Hébergement"],
     "Die Webseite wird über GitHub Pages (GitHub Inc., USA) ausgeliefert. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse, damit die Seite angezeigt werden kann.": ["The website is delivered via GitHub Pages (GitHub Inc., USA). When you visit it, GitHub processes technically necessary data such as your IP address so that the page can be displayed.", "Le site est hébergé par GitHub Pages (GitHub Inc., États-Unis). Lors de votre visite, GitHub traite des données techniquement nécessaires, comme votre adresse IP, afin d’afficher la page."],
     "Schriftart": ["Font", "Police"],
@@ -278,7 +278,7 @@
     "Lokale Speicherung": ["Local storage", "Stockage local"],
     "Deine gewählte Sprache wird in deinem Browser gespeichert (Local Storage), damit sie beim nächsten Besuch erhalten bleibt. Das ist kein Cookie und wird nicht an mich übermittelt.": ["Your chosen language is stored in your browser (local storage) so that it is kept for your next visit. This is not a cookie and is not sent to me.", "La langue choisie est enregistrée dans votre navigateur (stockage local) afin d’être conservée lors de votre prochaine visite. Ce n’est pas un cookie et elle ne m’est pas transmise."],
     "Deine Rechte": ["Your rights", "Vos droits"],
-    "Du kannst jederzeit Auskunft über deine Daten verlangen sowie deren Berichtigung oder Löschung. Schreib mir dazu an <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>.": ["You can request information about your data at any time, as well as its correction or deletion. Write to me at <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>.", "Vous pouvez à tout moment demander des informations sur vos données, ainsi que leur rectification ou leur suppression. Écrivez-moi à <a href=\"mailto:e.timmer@gmx.ch\">e.timmer@gmx.ch</a>."],
+    "Du kannst jederzeit Auskunft über deine Daten verlangen sowie deren Berichtigung oder Löschung. Schreib mir dazu an <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>.": ["You can request information about your data at any time, as well as its correction or deletion. Write to me at <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>.", "Vous pouvez à tout moment demander des informations sur vos données, ainsi que leur rectification ou leur suppression. Écrivez-moi à <a href=\"mailto:eric@timmer.org\">eric@timmer.org</a>."],
     "Dein Beitrag zählt.": ["Your contribution counts.", "Chaque contribution compte."],
     "Danke, dass du mich auf diesem Weg unterstützt.": ["Thank you for supporting me on this journey.", "Merci de me soutenir dans cette aventure."],
     "Du führst ein Unternehmen?": ["Do you run a company?", "Vous dirigez une entreprise ?"],
@@ -679,7 +679,7 @@
     calEmpty: { de: "Im Moment sind keine passenden Turniere im Kalender.", en: "There are currently no matching tournaments in the calendar.", fr: "Aucun tournoi correspondant n’est actuellement au calendrier." },
     calFail: { de: "Der Kalender konnte nicht geladen werden. Du findest ihn direkt auf der WKF-Webseite: wkf.net/calendar", en: "The calendar could not be loaded. You can find it directly on the WKF website: wkf.net/calendar", fr: "Le calendrier n’a pas pu être chargé. Vous le trouverez directement sur le site de la WKF : wkf.net/calendar" },
     formMissing: { de: "Bitte fülle Name, eine gültige E-Mail-Adresse und deine Nachricht aus.", en: "Please fill in your name, a valid email address and your message.", fr: "Veuillez indiquer votre nom, une adresse e-mail valide et votre message." },
-    formFailed: { de: "Das hat leider nicht geklappt. Schreib mir direkt an e.timmer@gmx.ch.", en: "Sorry, that didn’t work. Please write to me directly at e.timmer@gmx.ch.", fr: "Désolé, cela n’a pas fonctionné. Écrivez-moi directement à e.timmer@gmx.ch." },
+    formFailed: { de: "Das hat leider nicht geklappt. Schreib mir direkt an eric@timmer.org.", en: "Sorry, that didn’t work. Please write to me directly at eric@timmer.org.", fr: "Désolé, cela n’a pas fonctionné. Écrivez-moi directement à eric@timmer.org." },
     formMail: { de: "Stattdessen im E-Mail-Programm öffnen", en: "Open in your email app instead", fr: "Ouvrir plutôt dans votre application e-mail" },
     coThanks: { de: "Danke, {n}! Deine Anmeldung ist bei mir angekommen. Zum Abschluss überweise bitte den Beitrag:", en: "Thank you, {n}! I’ve received your sign-up. To complete it, please transfer your contribution:", fr: "Merci, {n} ! J’ai bien reçu votre inscription. Pour la finaliser, merci de virer votre contribution :" },
     coMissing: { de: "Bitte fülle Vorname, Nachname, eine gültige E-Mail-Adresse und deine Adresse aus.", en: "Please fill in your first name, last name, a valid email address and your address.", fr: "Merci d’indiquer votre prénom, votre nom, une adresse e-mail valide et votre adresse." },
@@ -1014,7 +1014,7 @@
       var body = msg + '\n\n' + name + ' <' + mail + '>';
       cErr.textContent = T('formFailed') + ' ';
       var a = document.createElement('a');
-      a.href = 'mailto:e.timmer@gmx.ch?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+      a.href = 'mailto:eric@timmer.org?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
       a.textContent = T('formMail');
       cErr.appendChild(a); cErr.hidden = false;
     }).then(function () { cSend.disabled = false; cSend.textContent = tr('Nachricht senden'); });
@@ -1068,7 +1068,7 @@
           try { console.warn('Gönnerclub-Anmeldung:', err); } catch (x) {}
           coErr.textContent = T('formFailed') + ' ';
           var a = document.createElement('a');
-          a.href = 'mailto:e.timmer@gmx.ch?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(msg);
+          a.href = 'mailto:eric@timmer.org?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(msg);
           a.textContent = T('formMail');
           coErr.appendChild(a); coErr.hidden = false;
         }).then(function () { coSend.disabled = false; coSend.textContent = tr('Weiter zur Zahlung'); });
