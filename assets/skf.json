@@ -36,10 +36,22 @@
    "date": "2026-10-02"
   },
   {
+   "place": 7,
+   "tournament": "Lion Cup",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-09-25"
+  },
+  {
    "place": 1,
    "tournament": "Swiss Karate League Züri Oberland",
    "category": "Male Kumite -60 Kg",
    "date": "2026-09-05"
+  },
+  {
+   "place": 1,
+   "tournament": "International Basel Open Masters",
+   "category": "Male Kumite -60 Kg",
+   "date": "2026-08-29"
   },
   {
    "place": null,
@@ -94,6 +106,12 @@
    "tournament": "Karate1 Series A – Salzburg 2025",
    "category": "Male Kumite -60 Kg",
    "date": "2025-09-05"
+  },
+  {
+   "place": 5,
+   "tournament": "15. International Basel Open Masters 2025",
+   "category": "Male Kumite -60 Kg",
+   "date": "2025-08-30"
   },
   {
    "place": 3,
@@ -487,5 +505,5 @@
   }
  ],
  "dan": "",
- "checked": "2026-12-06"
+ "checked": "2026-12-08"
 }
