@@ -13,6 +13,16 @@
    "eric": true
   },
   {
+   "id": 449,
+   "cat": "premier-league",
+   "name": "Karate One Premier League Istanbul",
+   "city": "Istanbul, Türkiye",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "url": "https://www.wkf.net/karate-one/championship/!/449/2027-karate-one-premier-league-istanbul",
+   "eric": true
+  },
+  {
    "id": 820270320,
    "cat": "swiss-league",
    "name": "Swiss Karate League Kreuzlingen",

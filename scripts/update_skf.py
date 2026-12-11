@@ -76,7 +76,7 @@ def parse(page):
     for dt, dd in re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", block(prof, "skf-prof__facts") or "", re.S):
         facts[text(dt)] = text(dd)
     d["facts"] = facts
-    med = block(prof, "skf-prof__medals") or ""
+    med = re.sub(r"<!--.*?-->", "", block(prof, "skf-prof__medals") or "", flags=re.S)
     nums = {}
     for n, lab in re.findall(r"<b[^>]*>\s*(\d+)\s*</b>\s*([^<]+)", med):
         nums[lab.strip().lower()] = int(n)
@@ -97,11 +97,13 @@ def parse(page):
         hist.append({"year": int(y), "meta": text(meta)})
     d["history"] = hist
     dan = block(prof, "skf-dangrad__list", "ul")
-    d["dan"] = text(dan).replace(" · ", ", ") if dan else ""
+    d["dan"] = text(dan).replace(" · ", ", ") if dan else facts.get("Dan-Grad", "")
     # Plausibilität
     m = d["medals"]
     if not res:
         raise SystemExit("Keine Resultate gefunden")
+    if not m["starts"]:
+        raise SystemExit(f"Medaillenbilanz nicht gefunden (Seitenaufbau geändert?): {m}")
     if m["starts"] and (m["gold"] + m["silver"] + m["bronze"] > m["starts"]):
         raise SystemExit(f"Unplausible Medaillen: {m}")
     if not facts.get("Kaderstufe"):
