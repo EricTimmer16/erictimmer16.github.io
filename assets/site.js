@@ -27,7 +27,7 @@
     "Viertelfinal EM 2026 · Schweizer Meister 2026": ["Quarter-finals, 2026 Europeans · Swiss champion 2026", "Quarts de finale, Euro 2026 · Champion de Suisse 2026"],
     "Fotos": ["Photos", "Photos"],
     "Bilder für deinen Bericht.": ["Images for your story.", "Des images pour votre article."],
-    "Alle Fotos: Kjetil Waber. Bitte nenne den Fotografen und melde dich kurz bei mir, bevor du ein Bild veröffentlichst.": ["All photos: Kjetil Waber. Please credit the photographer and get in touch with me briefly before publishing an image.", "Toutes les photos : Kjetil Waber. Merci de citer le photographe et de me contacter brièvement avant de publier une image."],
+    "Alle Fotos: Kjetil Waber. Du darfst sie für Berichte über mich verwenden, bitte mit dem Vermerk «Foto: Kjetil Waber».": ["All photos: Kjetil Waber. You may use them for stories about me, please credit «Photo: Kjetil Waber».", "Toutes les photos : Kjetil Waber. Vous pouvez les utiliser pour des articles sur moi, avec la mention « Photo : Kjetil Waber »."],
     "Herunterladen": ["Download", "Télécharger"],
     "Wettkampf, Querformat": ["Competition, landscape", "Compétition, format paysage"],
     "EM Frankfurt 2026": ["2026 Europeans, Frankfurt", "Euro 2026, Francfort"],
