@@ -1,6 +1,7 @@
 {
-  "_hilfe": "Laufband oben auf jeder Seite. Neue Meldung = neuer Block ganz oben in 'items'. Felder: date (JJJJ-MM-TT), de/en/fr (Text), link (optional). Meldungen mit 'breaking': true bekommen ein rotes BREAKING-Schild. Platzhalter: {rank} = aktueller Weltrang, {next} = nächstes Turnier, bei dem Eric am Start ist (beides automatisch). Meldungen älter als 'max_tage' werden ausgeblendet. Das Laufband ganz ausschalten: 'aktiv': false. 'img' (optional) = Bild für die Karte «Das ist neu.» auf der Startseite; dort erscheinen die 3 neusten Meldungen mit Bild. Meldungen mit 'breaking': true bekommen zusätzlich einen roten «Neu»-Punkt im Menü bei der verlinkten Seite, solange sie jünger als 'neu_tage' sind.",
+  "_hilfe": "Laufband oben auf jeder Seite. Neue Meldung = neuer Block ganz oben in 'items'. Felder: date (JJJJ-MM-TT), de/en/fr (Text), link (optional). Meldungen mit 'breaking': true bekommen ein rotes BREAKING-Schild. Platzhalter: {rank} = aktueller Weltrang, {next} = nächstes Turnier, bei dem Eric am Start ist (beides automatisch). Meldungen älter als 'max_tage' werden ausgeblendet. Das Laufband ganz ausschalten: 'aktiv': false. 'img' (optional) = Bild für die Karte «Das ist neu.» auf der Startseite; dort erscheinen die 3 neusten Meldungen mit Bild. Meldungen mit 'breaking': true bekommen zusätzlich einen roten «Neu»-Punkt im Menü bei der verlinkten Seite, solange sie jünger als 'neu_tage' sind. 'laufband': false = das rote Laufband oben ist aus (seit 14.12.2026 auf Erics Wunsch, zu störend); «Das ist neu.» auf der Startseite und die Neu-Punkte im Menü laufen weiter.",
   "aktiv": true,
+  "laufband": false,
   "max_tage": 120,
   "neu_tage": 14,
   "items": [

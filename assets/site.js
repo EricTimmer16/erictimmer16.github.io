@@ -5,6 +5,52 @@
   /* ================= Sprachen: DE (Original) · EN · FR =================
      Schlüssel = deutscher Originaltext (innerHTML bzw. Attribut), Wert = [Englisch, Französisch] */
   var D = {
+    "Was kommt": ["What’s next", "À venir"],
+    "Der Blick nach vorne.": ["Looking ahead.", "Le regard vers l’avant."],
+    "Die nächsten Turniere, die nächsten Ziele. Schau live zu, wenn ich auf die Matte gehe.": ["The next tournaments, the next goals. Watch live when I step onto the mat.", "Les prochains tournois, les prochains objectifs. Regardez en direct quand je monte sur le tatami."],
+    "12. Januar 2027": ["12 January 2027", "12 janvier 2027"],
+    "Eingeladen an die Aargauer Sport-Gala.": ["Invited to the Aargau Sports Gala.", "Invité au Gala du sport argovien."],
+    "Der Kanton Aargau ehrt seine erfolgreichsten Sportlerinnen und Sportler. Am 12. Januar wird bekannt, ob ich nominiert bin.": ["The canton of Aargau honours its most successful athletes. On 12 January, I’ll find out whether I’ve been nominated.", "Le canton d’Argovie honore ses sportives et sportifs les plus performants. Le 12 janvier, je saurai si je suis nominé."],
+    "Zur Sport-Gala": ["About the gala", "Le gala"],
+    "Ziel 2027": ["Goal for 2027", "Objectif 2027"],
+    "Top 32 der Welt.": ["Top 32 in the world.", "Top 32 mondial."],
+    "Mit jedem internationalen Turnier sammle ich Weltranglistenpunkte. Mein Ziel für 2027: die Top 32 und die Qualifikation für die European Games.": ["Every international tournament earns me world ranking points. My goal for 2027: the top 32 and qualifying for the European Games.", "Chaque tournoi international me rapporte des points au classement mondial. Mon objectif pour 2027 : le top 32 et la qualification pour les Jeux européens."],
+    "Zur Weltrangliste": ["World ranking", "Classement mondial"],
+    "Danach geht es weiter.": ["And after that.", "Et ensuite."],
+    "<b>Begleite mich auf diesem Weg.</b> Jeder Beitrag hilft mir, an die Turniere zu reisen, die mich nach vorne bringen.": ["<b>Join me on this journey.</b> Every contribution helps me travel to the tournaments that move me forward.", "<b>Accompagnez-moi sur ce chemin.</b> Chaque contribution m’aide à me rendre aux tournois qui me font progresser."],
+    "Gönner werden": ["Become a supporter", "Devenir supporter"],
+    "Sponsor werden": ["Become a sponsor", "Devenir sponsor"],
+    "Meine Geschichte, mein Team, Mentaltraining und Physio": ["My story, my team, mental training and physio", "Mon histoire, mon équipe, préparation mentale et physio"],
+    "Unterstütze mich schon ab CHF 50": ["Support me from CHF 50", "Soutenez-moi dès CHF 50"],
+    "Unterstütze meinen Weg": ["Support my journey", "Soutenir mon parcours"],
+    "Mein Team": ["My team", "Mon équipe"],
+    "Shotokan-Verband": ["Shotokan federation", "Fédération Shotokan"],
+    "Swiss Shotokan Karate Federation": ["Swiss Shotokan Karate Federation", "Swiss Shotokan Karate Federation"],
+    "Mein Verband im Shotokan-Karate, meiner Stilrichtung.": ["My federation in Shotokan karate, my style.", "Ma fédération de karaté Shotokan, mon style."],
+    "Warum ein Gönnerclub?": ["Why a supporters’ club?", "Pourquoi un club des supporters ?"],
+    "Darum zählt deine Unterstützung.": ["Why your support matters.", "Pourquoi votre soutien compte."],
+    "Karate ist kein Profisport.": ["Karate isn’t a professional sport.", "Le karaté n’est pas un sport professionnel."],
+    "Im Karate gibt es keine grossen Preisgelder und kaum Fernsehgeld. Wer an die Weltspitze will, bezahlt vieles selbst.": ["Karate has no big prize money and hardly any TV money. If you want to reach the top, you pay for a lot yourself.", "Le karaté n’offre ni grosses primes ni droits TV importants. Pour viser le sommet mondial, on paie beaucoup de sa poche."],
+    "Sport und Lehre zugleich.": ["Sport and apprenticeship at once.", "Sport et apprentissage en même temps."],
+    "Ich trainiere rund zehnmal pro Woche und mache daneben meine KV-Lehre. Für Reisen an internationale Turniere bleibt da wenig übrig.": ["I train around ten times a week while doing my commercial apprenticeship. That leaves little for travel to international tournaments.", "Je m’entraîne une dizaine de fois par semaine tout en faisant mon apprentissage d’employé de commerce. Il reste peu pour les voyages vers les tournois internationaux."],
+    "Ein klares Ziel.": ["A clear goal.", "Un objectif clair."],
+    "Die Top 32 der Welt und die European Games 2027. Dafür brauche ich Punkte, und die gibt es nur an internationalen Turnieren.": ["The world’s top 32 and the 2027 European Games. For that I need points, and you only get them at international tournaments.", "Le top 32 mondial et les Jeux européens 2027. Pour cela, il me faut des points, et on ne les obtient que dans les tournois internationaux."],
+    "Du bist mit dabei.": ["You’re part of it.", "Vous en faites partie."],
+    "Als Gönner bist du nah dran: mit Updates, einem persönlichen Dankeschön und dem guten Gefühl, Teil dieses Wegs zu sein.": ["As a supporter, you’re close to the action: with updates, a personal thank-you and the good feeling of being part of this journey.", "En tant que supporter, vous êtes aux premières loges : des nouvelles, un merci personnel et le plaisir de faire partie de ce parcours."],
+    "So wird deine Firma sichtbar.": ["How your company gets seen.", "Comment votre entreprise gagne en visibilité."],
+    "Auf der Matte, unterwegs und online: Wähle, was zu deiner Firma passt, oder kombiniere mehrere Möglichkeiten.": ["On the mat, on the road and online: choose what suits your company, or combine several options.", "Sur le tatami, en déplacement et en ligne : choisissez ce qui convient à votre entreprise, ou combinez plusieurs options."],
+    "Auf der Matte und unterwegs": ["On the mat and on the road", "Sur le tatami et en déplacement"],
+    "Online und auf Social Media": ["Online and on social media", "En ligne et sur les réseaux sociaux"],
+    "Skizze einer Kamera, die dein Produkt filmt": ["Sketch of a camera filming your product", "Croquis d’une caméra qui filme votre produit"],
+    "Produktplatzierung": ["Product placement", "Placement de produit"],
+    "Dein Produkt in meinem Alltag als Athlet: im Training, auf Reisen und an Turnieren. Echt und glaubwürdig in Fotos und Videos.": ["Your product in my everyday life as an athlete: in training, on the road and at tournaments. Genuine and credible in photos and videos.", "Votre produit dans mon quotidien d’athlète : à l’entraînement, en voyage et en compétition. Authentique et crédible, en photos et en vidéos."],
+    "Skizze meiner Webseite mit Platz für dein Logo": ["Sketch of my website with space for your logo", "Croquis de mon site avec de la place pour votre logo"],
+    "Auf meiner Webseite": ["On my website", "Sur mon site"],
+    "Dein Logo mit Link zu deiner Firma auf erictimmer.ch, auf der Partner-Seite und auf der Startseite.": ["Your logo with a link to your company on erictimmer.ch, on the partners page and on the home page.", "Votre logo avec un lien vers votre entreprise sur erictimmer.ch, sur la page partenaires et sur la page d’accueil."],
+    "Skizze eines Instagram-Beitrags mit deiner Firma": ["Sketch of an Instagram post featuring your company", "Croquis d’une publication Instagram avec votre entreprise"],
+    "Instagram und Social Media": ["Instagram and social media", "Instagram et réseaux sociaux"],
+    "Posts, Stories und Reels auf @ericsskf mit über 12'000 Followern. Ich stelle dein Produkt persönlich vor und markiere deine Firma.": ["Posts, stories and reels on @ericsskf with over 12,000 followers. I present your product personally and tag your company.", "Publications, stories et reels sur @ericsskf, avec plus de 12 000 abonnés. Je présente votre produit personnellement et j’identifie votre entreprise."],
+    "<b>Ab CHF 1000</b> kommt dein Logo auf mein Gi, meinen Rucksack oder meine Nationalkader-Tasche. Produktplatzierung, Webseite und Social Media gibt es einzeln oder als Paket. Die Details besprechen wir persönlich.": ["<b>From CHF 1000</b>, your logo goes on my gi, my backpack or my national team bag. Product placement, website and social media are available individually or as a package. We’ll discuss the details in person.", "<b>Dès CHF 1000</b>, votre logo figure sur mon kimono, mon sac à dos ou mon sac de l’équipe nationale. Placement de produit, site web et réseaux sociaux sont proposés séparément ou en pack. Nous discuterons des détails en personne."],
     "Hauptnavigation": ["Main navigation", "Navigation principale"],
     "Highlights": ["Highlights", "Temps forts"],
     "Galerie": ["Gallery", "Galerie"],
@@ -657,6 +703,15 @@
     "Ich wohne zusammen mit meinem Vater und meiner Schwester in Sisseln. Zu Hause tanke ich auf, zwischen Training, Lehre und Turnieren.": ["I live with my father and my sister in Sisseln. Home is where I recharge between training, work and tournaments.", "J’habite avec mon père et ma sœur à Sisseln. C’est à la maison que je recharge les batteries, entre entraînements, apprentissage et tournois."]
   };
   var UI = {
+    nuSoon: { de: "Nächster Start", en: "Next competition", fr: "Prochaine compétition" },
+    nuNow: { de: "Jetzt am Start", en: "Competing now", fr: "En compétition" },
+    nuNone: { de: "Die nächsten Turniere folgen bald.", en: "My next competitions will be announced soon.", fr: "Mes prochaines compétitions seront bientôt annoncées." },
+    nuDay: { de: "Tag bis zum Start", en: "day to go", fr: "jour avant le départ" },
+    nuDays: { de: "Tage bis zum Start", en: "days to go", fr: "jours avant le départ" },
+    nuInfo: { de: "Zum Turnier", en: "Tournament info", fr: "Infos du tournoi" },
+    liveBtn: { de: "Livestream", en: "Live stream", fr: "Diffusion en direct" },
+    liveNow: { de: "Jetzt live schauen", en: "Watch live now", fr: "Regarder en direct" },
+    nuTab: { de: "Turnier und Livestream öffnen sich in einem neuen Tab. Meine Seite bleibt offen, du kommst jederzeit zurück.", en: "The tournament page and live stream open in a new tab. My site stays open, so you can come back any time.", fr: "La page du tournoi et la diffusion s’ouvrent dans un nouvel onglet. Mon site reste ouvert, vous pouvez y revenir à tout moment." },
     statement: { de: "Mit sechs Jahren stand ich zum ersten Mal auf der Matte. Heute kämpfe ich für die *Schweiz* gegen die Besten der Welt. Das alles neben meiner KV-Lehre und mit rund zehn Trainings pro Woche. Mein Ziel ist klar: ganz *an* *die* *Spitze.*", en: "I first stepped onto the mat at the age of six. Today I fight for *Switzerland* against the best in the world. All of this alongside my commercial apprenticeship, with around ten training sessions a week. My goal is clear: to make it to the very *top.*", fr: "À six ans, je suis monté pour la première fois sur le tatami. Aujourd’hui, je combats pour la *Suisse* contre les meilleurs du monde. Le tout en parallèle de mon apprentissage commercial, avec une dizaine d’entraînements par semaine. Mon objectif est clair : atteindre le *sommet.*" },
     foto: { de: "Foto", en: "Photo", fr: "Photo" },
     ua: { de: "u. a.", en: "and others", fr: "et autres" },
@@ -1276,7 +1331,35 @@
     window.addEventListener('resize', function () { if (MAP && mapVB) mapSetVB(mapVB[0], mapVB[1], mapVB[2], mapVB[3]); });
   })();
 
+  /* Livestream (Dezember 2026): Premier League und WM 2027 zeigt Eurovision Sport gratis, sonst der WKF-YouTube-Kanal.
+     Schweizer Turniere (src skf/sportdata) haben keinen Stream. */
+  var LIVE_YT = 'https://www.youtube.com/user/WKFKarateWorldChamps/streams', LIVE_EV = 'https://eurovisionsport.com/';
+  function liveUrl(e) { if (!e || e.src) return null; return (e.cat === 'premier-league' || e.cat === 'wm') ? LIVE_EV : LIVE_YT; }
+  function isoToday() { var t = new Date(); return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
+  function nextEric() { var d = isoToday(), best = null; (CAL || []).forEach(function (e) { if (e.eric && e.end >= d && (!best || e.start < best.start)) best = e; }); return best; }
+  function renderNextUp() {
+    var box = document.getElementById('nextup'); if (!box) return;
+    box.innerHTML = '';
+    var e = nextEric();
+    if (!e) { box.appendChild(calEl('div', 'fc-k', T('nuSoon'))); box.appendChild(calEl('h3', '', T('nuNone'))); return; }
+    var a = calDate(e.start), b = calDate(e.end), t = calDate(isoToday()), now = e.start <= isoToday();
+    var k = calEl('div', 'fc-k'); if (now) k.appendChild(calEl('i', 'live-dot')); k.appendChild(document.createTextNode(T(now ? 'nuNow' : 'nuSoon'))); box.appendChild(k);
+    var days = Math.round((a - t) / 864e5);
+    var cd = calEl('div', 'fc-cd');
+    if (now) cd.textContent = 'LIVE'; else { cd.textContent = days; cd.appendChild(calEl('small', '', T(days === 1 ? 'nuDay' : 'nuDays'))); }
+    box.appendChild(cd);
+    box.appendChild(calEl('h3', '', evName(e)));
+    box.appendChild(calEl('p', '', (e.city ? evCity(e) + ' · ' : '') + calRange(a, b)));
+    var bt = calEl('div', 'fc-btns');
+    var go = calEl('a', 'btn btn-sm', T('nuInfo')); go.href = e.url; go.target = '_blank'; go.rel = 'noopener'; bt.appendChild(go);
+    var lv = liveUrl(e);
+    if (lv) { var l = calEl('a', 'btn btn-sm btn-o', T(now ? 'liveNow' : 'liveBtn')); l.href = lv; l.target = '_blank'; l.rel = 'noopener'; bt.appendChild(l); }
+    box.appendChild(bt);
+    box.appendChild(calEl('p', 'fc-note', T('nuTab')));
+  }
+
   function renderCal() {
+    renderNextUp();
     var boxes = Array.prototype.slice.call(document.querySelectorAll('#cal, #calnext'));
     if (!boxes.length) return;
     var t = new Date(), today = new Date(t.getFullYear(), t.getMonth(), t.getDate());
@@ -1286,6 +1369,7 @@
       if (!CAL) return;
       var limit = +box.getAttribute('data-limit') || 0, grouped = !limit;
       var list = CAL.filter(function (e) { return calDate(e.end) >= today && (calFilter === 'all' || e.cat === calFilter || !grouped); });
+      if (box.hasAttribute('data-skip-next')) { var nx = nextEric(); if (nx) list = list.filter(function (e) { return e.id !== nx.id; }); }
       if (limit) list = list.slice(0, limit);
       if (!list.length) { box.appendChild(calEl('p', 'cal-note', T('calEmpty'))); if (box.id === 'cal') renderMap(list); return; }
       var ul = calEl('ul', 'cal-list'), lastKey = '';
@@ -1307,6 +1391,8 @@
         m.appendChild(tags);
         m.appendChild(calEl('h3', '', evName(e)));
         m.appendChild(calEl('p', '', (e.city ? evCity(e) + ' · ' : '') + calRange(a, b)));
+        var lvu = e.eric && liveUrl(e);
+        if (lvu) { var lnow = e.start <= isoToday(), lv = calEl('a', 'ce-live' + (lnow ? ' now' : '')); lv.href = lvu; lv.target = '_blank'; lv.rel = 'noopener'; lv.appendChild(calEl('i')); lv.appendChild(document.createTextNode(T(lnow ? 'liveNow' : 'liveBtn'))); m.appendChild(lv); }
         /* Ganze Karte ist der Link (unsichtbare Fläche über der Karte), sichtbar nur ein dezenter Pfeil */
         var go = calEl('a', 'ce-link');
         go.href = e.url; go.target = '_blank'; go.rel = 'noopener';
@@ -1327,7 +1413,7 @@
       Array.prototype.forEach.call(chips.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       renderCal();
     });
-    if (!document.getElementById('cal') && !document.getElementById('calnext')) return;
+    if (!document.getElementById('cal') && !document.getElementById('calnext') && !document.getElementById('nextup')) return;
     var day = new Date().toISOString().slice(0, 10);
     fetch('assets/calendar.json?d=' + day).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { CAL = j.events || []; renderCal(); })
@@ -1458,8 +1544,6 @@
     var el = document.createElement('div');
     el.className = 'newsticker'; el.hidden = true; el.setAttribute('role', 'region');
     el.innerHTML = '<div class="nt-badge"><i></i><span>Breaking News</span></div><div class="nt-view"><div class="nt-track"></div></div>';
-    nav.appendChild(el);
-    news.el = el;
     var day = new Date().toISOString().slice(0, 10);
     function get(u) { return fetch(u + '?d=' + day, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
     Promise.all([
@@ -1469,6 +1553,7 @@
     ]).then(function (r) {
       if (!r[0] || r[0].aktiv === false) return;
       news.data = r[0];
+      if (r[0].laufband !== false) { nav.appendChild(el); news.el = el; }
       if (r[1] && r[1].rank) news.rank = r[1].rank;
       if (r[2]) news.next = newsNext(r[2].events);
       renderNews();

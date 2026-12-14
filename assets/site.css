@@ -1407,3 +1407,56 @@ a.reel:hover { text-decoration: none; color: #fff; }
 }
 :root[data-theme="dark"] :is(.pill, .btn, .ce-t.ce-me, .co-steps li.on b, .reel-play) { --red: #d70015; }
 .ce-t.c-em, .ce-t.c-wm, .ce-t.c-quali, .ce-t.c-swiss-sm { background: color-mix(in srgb, var(--red) 10%, transparent); color: color-mix(in srgb, var(--red) 82%, var(--fg)); }
+
+/* ===== Dezember 2026: «Was kommt» (Startseite), Livestream, Team auf Über mich, Sponsoring online, Warum Gönnerclub ===== */
+.fut { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 18px; margin-top: 48px; }
+@media (max-width: 980px) { .fut { grid-template-columns: 1fr 1fr; } .fut .fc-next { grid-column: 1 / -1; } }
+@media (max-width: 620px) { .fut { grid-template-columns: 1fr; } }
+.fc { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 10px; min-height: 300px; padding: 28px 26px 26px; border-radius: 16px; background: var(--card); box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 30px -22px color-mix(in srgb, var(--red) 40%, transparent); }
+.fc .fc-k { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.fc h3 { font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
+.fc p { margin: 0; color: var(--muted); font-size: 16px; }
+.fc .fc-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 14px; }
+.fc-next { background: radial-gradient(120% 90% at 100% 0%, rgba(255,69,58,.42), transparent 55%), #0b0b0d; color: #f5f5f7; }
+.fc-next .fc-k { color: #ff6b5e; }
+.fc-next h3 { font-size: 28px; }
+.fc-next p { color: rgba(245,245,247,.72); }
+.fc-next .btn-o { color: #fff; border-color: rgba(255,255,255,.55); }
+.fc-next .fc-note { font-size: 13px; color: rgba(245,245,247,.5); }
+.fc-cd { font-family: var(--display); font-weight: 900; font-size: 64px; line-height: .95; letter-spacing: -.03em; color: #fff; }
+.fc-cd small { display: block; margin-top: 6px; font-family: var(--text); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,245,247,.6); }
+.live-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: currentColor; animation: livePulse 1.6s ease-out infinite; }
+@keyframes livePulse { 0% { box-shadow: 0 0 0 0 rgba(255,69,58,.65); } 70% { box-shadow: 0 0 0 10px rgba(255,69,58,0); } 100% { box-shadow: 0 0 0 0 rgba(255,69,58,0); } }
+.fut-sub { margin: 64px 0 0; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+.fut-sub + .cal { margin-top: 18px; }
+.fut-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; margin-top: 56px; padding: 30px 32px; border-radius: 16px; background: var(--grad); color: #fff; }
+.fut-cta p { max-width: 560px; font-size: 19px; line-height: 1.4; }
+.fut-cta-b { display: flex; flex-wrap: wrap; gap: 12px; }
+.fut-cta .btn { background: #fff; color: #b00012; }
+.fut-cta .btn:hover { color: #b00012; }
+.fut-cta .btn-o { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
+.fut-cta .btn-o:hover { color: #fff; border-color: #fff; }
+/* Livestream-Knopf auf den Turnierkarten (liegt über der Karten-Linkfläche) */
+.ce .ce-live { position: relative; z-index: 3; display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; padding: 7px 12px; border-radius: 2px; background: var(--red); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; line-height: 1; }
+.ce .ce-live:hover { text-decoration: none; filter: brightness(1.1); }
+.ce .ce-live i { width: 0; height: 0; border-style: solid; border-width: 4.5px 0 4.5px 7px; border-color: transparent transparent transparent #fff; }
+.ce .ce-live.now i { width: 8px; height: 8px; border: 0; border-radius: 50%; background: #fff; animation: livePulse 1.6s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .live-dot, .ce .ce-live.now i { animation: none; } }
+/* Steckbrief: Weltrangliste verlinkt aufs WKF-Profil */
+.sb a.sb-link { color: inherit; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.sb a.sb-link:hover { text-decoration: none; }
+.sb a.sb-link:hover span:first-child { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; }
+.sb .sb-ext { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+.sb .sb-ext::after { content: " ↗"; }
+/* Team auf Über mich */
+.tiles .tl-span2 { grid-column: span 2; }
+@media (max-width: 560px) { .tiles .tl-span2 { grid-column: auto; } }
+.tl-logo .txt.sskf { font-family: var(--display); font-weight: 900; font-size: 44px; letter-spacing: .02em; color: #d70015; }
+/* Sponsoring: Zwischentitel */
+.eq-sub { margin: 48px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--panel-muted); }
+.eq-sub + .eq { margin-top: 20px; }
+/* Warum Gönnerclub */
+.traits.why .trait h3 { font-size: 20px; }
+@media (max-width: 980px) { .traits.why { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .traits.why { grid-template-columns: 1fr; } }
+.traits.why .trait { box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 30px -22px color-mix(in srgb, var(--red) 40%, transparent); }
