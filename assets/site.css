@@ -1460,6 +1460,6 @@ a.reel:hover { text-decoration: none; color: #fff; }
 @media (max-width: 980px) { .traits.why { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .traits.why { grid-template-columns: 1fr; } }
 .traits.why .trait { box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 30px -22px color-mix(in srgb, var(--red) 40%, transparent); }
-/* Startseite Hero in Farbe (14.12.2026, Eric: schwarz-weiss zu wenig auffällig). Foto: EM Frankfurt 2026, Kjetil Waber */
-.hero-full .hf-bg img { filter: saturate(1.12) contrast(1.06) brightness(.9); object-position: 70% 30%; }
-@media (max-width: 860px) { .hero-full .hf-bg img { object-position: 66% 0%; height: 126%; } }
+/* Startseite Hero in Farbe (14.12.2026, Eric: schwarz-weiss zu wenig auffällig). Foto: WM Venedig 2024 (04), Kjetil Waber, von Eric gewählt */
+.hero-full .hf-bg img { filter: saturate(1.12) contrast(1.06) brightness(.9); object-position: 75% 8%; }
+@media (max-width: 860px) { .hero-full .hf-bg img { object-position: 60% 0%; height: 126%; } }
