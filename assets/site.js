@@ -5,6 +5,41 @@
   /* ================= Sprachen: DE (Original) · EN · FR =================
      Schlüssel = deutscher Originaltext (innerHTML bzw. Attribut), Wert = [Englisch, Französisch] */
   var D = {
+    "Zur Webseite": ["Visit website", "Voir le site"],
+    "Presse und Medien.": ["Press and media.", "Presse et médias."],
+    "Hier findest du alles für einen Bericht über mich: Texte, Fakten, Fotos und meine Mediadaten.": ["Everything you need for a story about me: texts, facts, photos and my media kit.", "Tout ce qu’il vous faut pour un article sur moi : textes, faits, photos et mon kit média."],
+    "Mediadaten herunterladen (PDF)": ["Download media kit (PDF)", "Télécharger le kit média (PDF)"],
+    "Medienanfrage senden": ["Send a media request", "Envoyer une demande média"],
+    "Biografie": ["Biography", "Biographie"],
+    "Über mich in Kürze.": ["About me in brief.", "Moi, en bref."],
+    "Kurzversion": ["Short version", "Version courte"],
+    "Langversion": ["Long version", "Version longue"],
+    "Text kopieren": ["Copy text", "Copier le texte"],
+    "Eric Timmer (Jahrgang 2003) ist Karateka aus Sisseln AG und kämpft im Elite-Nationalkader der Swiss Karate Federation in der Kategorie Kumite −60 kg. 2026 wurde er Schweizer Meister und erreichte an der Europameisterschaft in Frankfurt den Viertelfinal. In der WKF-Weltrangliste ist er die Nummer 51 der Welt.": ["Eric Timmer (born 2003) is a karateka from Sisseln, Switzerland, and competes for the Swiss Karate Federation’s senior national team in the kumite −60 kg category. In 2026 he became Swiss champion and reached the quarter-finals at the European Championships in Frankfurt. In the WKF world ranking he is world number 51.", "Eric Timmer (né en 2003) est un karatéka de Sisseln (Argovie) et fait partie de l’équipe nationale seniors de la Swiss Karate Federation en kumité −60 kg. En 2026, il est devenu champion de Suisse et a atteint les quarts de finale des championnats d’Europe à Francfort. Au classement mondial WKF, il est numéro 51 mondial."],
+    "Eric Timmer (Jahrgang 2003) stammt aus Sisseln im Fricktal und stand mit sechs Jahren zum ersten Mal beim Karateclub Laufenburg auf der Matte. Schon als Jugendlicher war er international erfolgreich: 2015 wurde er Vize-Weltmeister Kata U14 an der WSKF-WM in Tokio, 2018 gewann er am WSKF World Cup in Dublin dreifach.": ["Eric Timmer (born 2003) comes from Sisseln in the Fricktal region and stepped onto the mat for the first time at the age of six at Karateclub Laufenburg. He was already successful internationally as a youngster: in 2015 he was runner-up in U14 kata at the WSKF World Championships in Tokyo, and in 2018 he won three titles at the WSKF World Cup in Dublin.", "Eric Timmer (né en 2003) vient de Sisseln, dans le Fricktal, et est monté pour la première fois sur le tatami à six ans, au Karateclub Laufenburg. Jeune, il brillait déjà au niveau international : vice-champion du monde de kata U14 aux Mondiaux WSKF de Tokyo en 2015, puis triple vainqueur à la Coupe du monde WSKF de Dublin en 2018."],
+    "Heute kämpft er im Kumite −60 kg und trainiert bei Hayabusa Karate-Do Basel. Seit 2023 gehört er zum Elite-Nationalkader der Swiss Karate Federation. Er startete an der Elite-WM 2023 in Budapest, wurde 2024 Fünfter an der U21-Weltmeisterschaft und erreichte 2026 an der Europameisterschaft in Frankfurt den Viertelfinal, sein bisher bestes Elite-Resultat. Im Oktober 2026 wurde er in Sursee Schweizer Meister, nach den Titeln 2019, 2020 und 2022.": ["Today he competes in kumite −60 kg and trains at Hayabusa Karate-Do Basel. He has been part of the Swiss Karate Federation’s senior national team since 2023. He competed at the 2023 senior World Championships in Budapest, finished fifth at the 2024 U21 World Championships and reached the quarter-finals at the 2026 European Championships in Frankfurt, his best senior result so far. In October 2026 he became Swiss champion in Sursee, after his titles in 2019, 2020 and 2022.", "Aujourd’hui, il combat en kumité −60 kg et s’entraîne au Hayabusa Karate-Do Basel. Depuis 2023, il fait partie de l’équipe nationale seniors de la Swiss Karate Federation. Il a participé aux Mondiaux seniors 2023 à Budapest, a terminé cinquième des Mondiaux U21 2024 et a atteint les quarts de finale des championnats d’Europe 2026 à Francfort, son meilleur résultat chez les seniors. En octobre 2026, il est devenu champion de Suisse à Sursee, après ses titres de 2019, 2020 et 2022."],
+    "Neben rund zehn Trainings pro Woche macht er seine kaufmännische Lehre (Kaufmann EFZ) bei der Securitas AG, in Zusammenarbeit mit der Sport Academy Zurich. Er wird von Swiss Olympic (Card Bronze) und der Stiftung Schweizer Sporthilfe gefördert. Sein Ziel für 2027: die Top 32 der WKF-Weltrangliste und die Qualifikation für die European Games.": ["Alongside around ten training sessions a week, he is doing his commercial apprenticeship (Swiss Federal VET Diploma) at Securitas AG, in cooperation with Sport Academy Zurich. He is supported by Swiss Olympic (Card Bronze) and the Swiss Sports Aid Foundation. His goal for 2027: the top 32 of the WKF world ranking and qualifying for the European Games.", "En plus d’une dizaine d’entraînements par semaine, il effectue son apprentissage d’employé de commerce (CFC) chez Securitas AG, en collaboration avec la Sport Academy Zurich. Il est soutenu par Swiss Olympic (Card Bronze) et la Fondation de l’Aide sportive suisse. Son objectif pour 2027 : le top 32 du classement mondial WKF et la qualification pour les Jeux européens."],
+    "Fakten": ["Facts", "Faits"],
+    "Das Wichtigste auf einen Blick.": ["The key facts at a glance.", "L’essentiel en un coup d’œil."],
+    "Disziplin": ["Discipline", "Discipline"],
+    "Elite-Nationalkader Swiss Karate Federation": ["Swiss Karate Federation senior national team", "Équipe nationale seniors de la Swiss Karate Federation"],
+    "Grösste Erfolge": ["Biggest successes", "Plus grands succès"],
+    "Viertelfinal EM 2026 · Schweizer Meister 2026": ["Quarter-finals, 2026 Europeans · Swiss champion 2026", "Quarts de finale, Euro 2026 · Champion de Suisse 2026"],
+    "Fotos": ["Photos", "Photos"],
+    "Bilder für deinen Bericht.": ["Images for your story.", "Des images pour votre article."],
+    "Alle Fotos: Kjetil Waber. Bitte nenne den Fotografen und melde dich kurz bei mir, bevor du ein Bild veröffentlichst.": ["All photos: Kjetil Waber. Please credit the photographer and get in touch with me briefly before publishing an image.", "Toutes les photos : Kjetil Waber. Merci de citer le photographe et de me contacter brièvement avant de publier une image."],
+    "Herunterladen": ["Download", "Télécharger"],
+    "Wettkampf, Querformat": ["Competition, landscape", "Compétition, format paysage"],
+    "EM Frankfurt 2026": ["2026 Europeans, Frankfurt", "Euro 2026, Francfort"],
+    "Porträt, Hochformat": ["Portrait, upright", "Portrait, format vertical"],
+    "Porträt Nationalkader": ["Portrait, national team", "Portrait, équipe nationale"],
+    "U21-WM 2024": ["2024 U21 Worlds", "Mondiaux U21 2024"],
+    "Eric Timmer schaut nach dem Punkt nach oben": ["Eric Timmer looking up after a point", "Eric Timmer lève les yeux après un point"],
+    "Eric Timmer im Angriff an der Europameisterschaft 2026 in Frankfurt": ["Eric Timmer attacking at the 2026 European Championships in Frankfurt", "Eric Timmer à l’attaque aux championnats d’Europe 2026 à Francfort"],
+    "Eric Timmer jubelt an der Schweizermeisterschaft 2026 in Sursee": ["Eric Timmer celebrating at the 2026 Swiss Championships in Sursee", "Eric Timmer exulte aux Championnats de Suisse 2026 à Sursee"],
+    "Porträt von Eric Timmer im schwarzen T-Shirt der Swiss Karate Federation": ["Portrait of Eric Timmer in the black Swiss Karate Federation T-shirt", "Portrait d’Eric Timmer avec le t-shirt noir de la Swiss Karate Federation"],
+    "Porträt von Eric Timmer in der roten Jacke der Swiss Karate Federation": ["Portrait of Eric Timmer in the red Swiss Karate Federation jacket", "Portrait d’Eric Timmer avec la veste rouge de la Swiss Karate Federation"],
+    "Eric Timmer mit erhobenem Arm an der U21-WM 2024 in Venedig": ["Eric Timmer raising his arm at the 2024 U21 World Championships in Venice", "Eric Timmer le bras levé aux Mondiaux U21 2024 à Venise"],
     "Was kommt": ["What’s next", "À venir"],
     "Der Blick nach vorne.": ["Looking ahead.", "Le regard vers l’avant."],
     "Die nächsten Turniere, die nächsten Ziele. Schau live zu, wenn ich auf die Matte gehe.": ["The next tournaments, the next goals. Watch live when I step onto the mat.", "Les prochains tournois, les prochains objectifs. Regardez en direct quand je monte sur le tatami."],
@@ -282,7 +317,7 @@
     "Vermerk: «Gönnerclub» und dein Name.": ["Reference: “Supporters’ club” and your name.", "Communication : « Club des supporters » et votre nom."],
     "Werde Teil des Teams.": ["Join the team.", "Rejoignez l’équipe."],
     "Ich suche Partner, die den Weg in die Weltspitze mitgehen wollen. Dafür biete ich echte Sichtbarkeit und eine Geschichte, die Menschen berührt.": ["I’m looking for partners who want to join me on my way to the top of the world. In return, I offer real visibility and a story that moves people.", "Je cherche des partenaires prêts à m’accompagner jusqu’au sommet mondial. En retour, j’offre une vraie visibilité et une histoire qui touche les gens."],
-    "12'400": ["12,400", "12 400"],
+    "12'000": ["12,000", "12 000"],
     "Follower auf Instagram, mit Wettkampf-Videos aus ganz Europa und der Welt.": ["followers on Instagram, with competition videos from all over Europe and the world.", "abonnés sur Instagram, avec des vidéos de compétition de toute l’Europe et du monde."],
     "Länder, in denen ich international gekämpft habe, von Georgien über Malaysia bis Mexiko.": ["countries where I have competed internationally, from Georgia to Malaysia and Mexico.", "pays où j’ai combattu à l’international, de la Géorgie à la Malaisie en passant par le Mexique."],
     "Sauberer Sport aus Überzeugung. Jede Nahrungsergänzung prüfe ich mit Antidoping Schweiz.": ["Clean sport out of conviction. I check every supplement with Antidoping Switzerland.", "Un sport propre par conviction. Je vérifie chaque complément alimentaire auprès d’Antidoping Suisse."],
@@ -1034,9 +1069,19 @@
     if (typeof dlg.showModal === 'function') { dlg.showModal(); } else { location.hash = '#kontakt'; return; }
     setTimeout(function () { (fName.value ? fMsg : fName).focus(); }, 50);
   }
+  /* Medien-Seite: «Text kopieren» (data-copy = ID des Textes) */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var src = document.getElementById(b.getAttribute('data-copy')); if (!src) return;
+      var txt = Array.prototype.map.call(src.querySelectorAll('p').length ? src.querySelectorAll('p') : [src], function (p) { return p.innerText.trim(); }).join('\n\n');
+      var old = b.innerHTML;
+      function done() { b.textContent = T('copied'); setTimeout(function () { b.innerHTML = old; }, 1600); }
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () {}); 
+    });
+  });
   function closeContact() { if (dlg.open) dlg.close(); }
   document.querySelectorAll('[data-contact]').forEach(function (el) {
-    el.addEventListener('click', function (e) { e.preventDefault(); openContact(); });
+    el.addEventListener('click', function (e) { e.preventDefault(); openContact(el.getAttribute('data-contact') || undefined); });
   });
   document.getElementById('cdx').addEventListener('click', closeContact);
   document.getElementById('cf-close').addEventListener('click', closeContact);
