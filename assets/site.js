@@ -15,7 +15,7 @@
     "Kurzversion": ["Short version", "Version courte"],
     "Langversion": ["Long version", "Version longue"],
     "Text kopieren": ["Copy text", "Copier le texte"],
-    "Eric Timmer (Jahrgang 2003) ist Karateka aus Sisseln AG und kämpft im Elite-Nationalkader der Swiss Karate Federation in der Kategorie Kumite −60 kg. 2026 wurde er Schweizer Meister und erreichte an der Europameisterschaft in Frankfurt den Viertelfinal. In der WKF-Weltrangliste ist er die Nummer 51 der Welt.": ["Eric Timmer (born 2003) is a karateka from Sisseln, Switzerland, and competes for the Swiss Karate Federation’s senior national team in the kumite −60 kg category. In 2026 he became Swiss champion and reached the quarter-finals at the European Championships in Frankfurt. In the WKF world ranking he is world number 51.", "Eric Timmer (né en 2003) est un karatéka de Sisseln (Argovie) et fait partie de l’équipe nationale seniors de la Swiss Karate Federation en kumité −60 kg. En 2026, il est devenu champion de Suisse et a atteint les quarts de finale des championnats d’Europe à Francfort. Au classement mondial WKF, il est numéro 51 mondial."],
+    "Eric Timmer (Jahrgang 2003) ist Karateka aus Sisseln AG und kämpft im Elite-Nationalkader der Swiss Karate Federation in der Kategorie Kumite −60 kg. 2026 wurde er Schweizer Meister und erreichte an der Europameisterschaft in Frankfurt den Viertelfinal. In der WKF-Weltrangliste ist er die Nummer 50 der Welt.": ["Eric Timmer (born 2003) is a karateka from Sisseln, Switzerland, and competes for the Swiss Karate Federation’s senior national team in the kumite −60 kg category. In 2026 he became Swiss champion and reached the quarter-finals at the European Championships in Frankfurt. In the WKF world ranking he is world number 50.", "Eric Timmer (né en 2003) est un karatéka de Sisseln (Argovie) et fait partie de l’équipe nationale seniors de la Swiss Karate Federation en kumité −60 kg. En 2026, il est devenu champion de Suisse et a atteint les quarts de finale des championnats d’Europe à Francfort. Au classement mondial WKF, il est numéro 50 mondial."],
     "Eric Timmer (Jahrgang 2003) stammt aus Sisseln im Fricktal und stand mit sechs Jahren zum ersten Mal beim Karateclub Laufenburg auf der Matte. Schon als Jugendlicher war er international erfolgreich: 2015 wurde er Vize-Weltmeister Kata U14 an der WSKF-WM in Tokio, 2018 gewann er am WSKF World Cup in Dublin dreifach.": ["Eric Timmer (born 2003) comes from Sisseln in the Fricktal region and stepped onto the mat for the first time at the age of six at Karateclub Laufenburg. He was already successful internationally as a youngster: in 2015 he was runner-up in U14 kata at the WSKF World Championships in Tokyo, and in 2018 he won three titles at the WSKF World Cup in Dublin.", "Eric Timmer (né en 2003) vient de Sisseln, dans le Fricktal, et est monté pour la première fois sur le tatami à six ans, au Karateclub Laufenburg. Jeune, il brillait déjà au niveau international : vice-champion du monde de kata U14 aux Mondiaux WSKF de Tokyo en 2015, puis triple vainqueur à la Coupe du monde WSKF de Dublin en 2018."],
     "Heute kämpft er im Kumite −60 kg und trainiert bei Hayabusa Karate-Do Basel. Seit 2023 gehört er zum Elite-Nationalkader der Swiss Karate Federation. Er startete an der Elite-WM 2023 in Budapest, wurde 2024 Fünfter an der U21-Weltmeisterschaft und erreichte 2026 an der Europameisterschaft in Frankfurt den Viertelfinal, sein bisher bestes Elite-Resultat. Im Oktober 2026 wurde er in Sursee Schweizer Meister, nach den Titeln 2019, 2020 und 2022.": ["Today he competes in kumite −60 kg and trains at Hayabusa Karate-Do Basel. He has been part of the Swiss Karate Federation’s senior national team since 2023. He competed at the 2023 senior World Championships in Budapest, finished fifth at the 2024 U21 World Championships and reached the quarter-finals at the 2026 European Championships in Frankfurt, his best senior result so far. In October 2026 he became Swiss champion in Sursee, after his titles in 2019, 2020 and 2022.", "Aujourd’hui, il combat en kumité −60 kg et s’entraîne au Hayabusa Karate-Do Basel. Depuis 2023, il fait partie de l’équipe nationale seniors de la Swiss Karate Federation. Il a participé aux Mondiaux seniors 2023 à Budapest, a terminé cinquième des Mondiaux U21 2024 et a atteint les quarts de finale des championnats d’Europe 2026 à Francfort, son meilleur résultat chez les seniors. En octobre 2026, il est devenu champion de Suisse à Sursee, après ses titres de 2019, 2020 et 2022."],
     "Neben rund zehn Trainings pro Woche macht er seine kaufmännische Lehre (Kaufmann EFZ) bei der Securitas AG, in Zusammenarbeit mit der Sport Academy Zurich. Er wird von Swiss Olympic (Card Bronze) und der Stiftung Schweizer Sporthilfe gefördert. Sein Ziel für 2027: die Top 32 der WKF-Weltrangliste und die Qualifikation für die European Games.": ["Alongside around ten training sessions a week, he is doing his commercial apprenticeship (Swiss Federal VET Diploma) at Securitas AG, in cooperation with Sport Academy Zurich. He is supported by Swiss Olympic (Card Bronze) and the Swiss Sports Aid Foundation. His goal for 2027: the top 32 of the WKF world ranking and qualifying for the European Games.", "En plus d’une dizaine d’entraînements par semaine, il effectue son apprentissage d’employé de commerce (CFC) chez Securitas AG, en collaboration avec la Sport Academy Zurich. Il est soutenu par Swiss Olympic (Card Bronze) et la Fondation de l’Aide sportive suisse. Son objectif pour 2027 : le top 32 du classement mondial WKF et la qualification pour les Jeux européens."],
@@ -95,7 +95,7 @@
     "Kontakt": ["Contact", "Contact"],
     "Karate · Kumite −60 kg · Schweizer Nationalkader": ["Karate · Kumite −60 kg · Swiss National Team", "Karaté · Kumité −60 kg · Équipe nationale suisse"],
     "Präzision statt Kraft.": ["Precision over power.", "La précision avant la force."],
-    "Ich bin Eric, Karateka aus Sisseln. Viertelfinal an der Europameisterschaft 2026, Nummer 51 der Welt. Mein nächstes Ziel: <b>die Top 32</b>.": ["I’m Eric, a karateka from Sisseln. Quarter-finalist at the 2026 European Championships, world number 51. My next goal: <b>the top 32</b>.", "Je suis Eric, karatéka de Sisseln. Quart de finale aux Championnats d’Europe 2026, numéro 51 mondial. Mon prochain objectif : <b>le top 32</b>."],
+    "Ich bin Eric, Karateka aus Sisseln. Viertelfinal an der Europameisterschaft 2026, Nummer 50 der Welt. Mein nächstes Ziel: <b>die Top 32</b>.": ["I’m Eric, a karateka from Sisseln. Quarter-finalist at the 2026 European Championships, world number 50. My next goal: <b>the top 32</b>.", "Je suis Eric, karatéka de Sisseln. Quart de finale aux Championnats d’Europe 2026, numéro 50 mondial. Mon prochain objectif : <b>le top 32</b>."],
     "Highlights ansehen": ["See the highlights", "Voir les temps forts"],
     "Partner werden": ["Become a partner", "Devenir partenaire"],
     "Film": ["Film", "Film"],
@@ -206,12 +206,12 @@
     "Vorheriges Foto": ["Previous photo", "Photo précédente"],
     "Nächstes Foto": ["Next photo", "Photo suivante"],
     "Weltrangliste": ["World ranking", "Classement mondial"],
-    "Platz 51. Und weiter nach oben.": ["No. 51. And still climbing.", "51<sup>e</sup> place. Et ce n’est pas fini."],
+    "Platz 50. Und weiter nach oben.": ["No. 50. And still climbing.", "50<sup>e</sup> place. Et ce n’est pas fini."],
     "Die WKF-Rangliste zählt die Resultate der letzten zwei Jahre. 2026 habe ich bei der Elite so viele Punkte geholt wie in keiner Saison zuvor.": ["The WKF ranking counts results from the last two years. In 2026 I scored more senior points than in any season before.", "Le classement WKF tient compte des résultats des deux dernières années. En 2026, j’ai récolté chez les seniors plus de points que lors de n’importe quelle saison précédente."],
     "Elite Kumite −60 kg": ["Senior kumite −60 kg", "Kumité seniors −60 kg"],
     "Position in der Weltrangliste, Platz 1 bis 100": ["World ranking position, places 1 to 100", "Position au classement mondial, places 1 à 100"],
     "Ziel: Top 32": ["Goal: top 32", "Objectif : top 32"],
-    "Heute: Nr. 51": ["Today: No. 51", "Aujourd’hui : n° 51"],
+    "Heute: Nr. 50": ["Today: No. 50", "Aujourd’hui : n° 50"],
     "Punkte 2026 nach Turnier": ["2026 points by tournament", "Points 2026 par tournoi"],
     "Aktuell gewertete Weltranglistenpunkte": ["World ranking points currently counting", "Points actuellement pris en compte au classement mondial"],
     "Frankfurt (GER), Europameisterschaft": ["Frankfurt (GER), European Championships", "Francfort (GER), Championnats d’Europe"],
@@ -681,7 +681,7 @@
     "Wohnort": ["Lives in", "Domicile"],
     "Kader": ["Squad", "Cadre"],
     "Schweizer Nationalkader": ["Swiss National Team", "Équipe nationale suisse"],
-    "Nr. 51 der Welt": ["No. 51 in the world", "N° 51 mondial"],
+    "Nr. 50 der Welt": ["No. 50 in the world", "N° 50 mondial"],
     "Erster Verein": ["First club", "Premier club"],
     "Karate seit": ["Karate since", "Karaté depuis"],
     "2009, mit sechs Jahren": ["2009, aged six", "2009, à six ans"],
@@ -779,7 +779,7 @@
     mailBody: { de: "Hallo Eric\n\nIch möchte deinem Gönnerclub beitreten: {t}.\n\nName:\nAdresse:\n\nLiebe Grüsse", en: "Hi Eric\n\nI’d like to join your supporters’ club: {t}.\n\nName:\nAddress:\n\nBest regards", fr: "Bonjour Eric\n\nJe souhaite rejoindre votre club des supporters : {t}.\n\nNom :\nAdresse :\n\nMeilleures salutations" },
     copied: { de: "Kopiert", en: "Copied", fr: "Copié" },
     selected: { de: "Markiert", en: "Selected", fr: "Sélectionné" },
-    desc: { de: "Eric Timmer, Karateka aus Sisseln (AG). Schweizer Nationalkader, Kumite −60 kg, Nummer 51 der WKF-Weltrangliste.", en: "Eric Timmer, karateka from Sisseln, Switzerland. Swiss National Team, kumite −60 kg, number 51 in the WKF world ranking.", fr: "Eric Timmer, karatéka de Sisseln (AG). Équipe nationale suisse, kumité −60 kg, numéro 51 du classement mondial WKF." }
+    desc: { de: "Eric Timmer, Karateka aus Sisseln (AG). Schweizer Nationalkader, Kumite −60 kg, Nummer 50 der WKF-Weltrangliste.", en: "Eric Timmer, karateka from Sisseln, Switzerland. Swiss National Team, kumite −60 kg, number 50 in the WKF world ranking.", fr: "Eric Timmer, karatéka de Sisseln (AG). Équipe nationale suisse, kumité −60 kg, numéro 50 du classement mondial WKF." }
   };
   var LANGS = ['de', 'en', 'fr'], lang = 'de';
   var i18nText = [], i18nAttr = [];
@@ -820,10 +820,10 @@
     });
   }
 
-  /* Weltrang-Marker: läuft beim Einblenden von 100 auf 51 */
+  /* Weltrang-Marker: läuft beim Einblenden von 100 auf 50 */
   var me = document.getElementById('me'), tb = document.getElementById('trackbox');
   if (!reduce && tb && me && tb.classList.contains('pre')) { me.style.transition = 'none'; me.style.left = '98%'; void me.offsetWidth; me.style.transition = ''; }
-  function onReveal(el) { if (tb && me && el === tb) me.style.left = '51%'; }
+  function onReveal(el) { if (tb && me && el === tb) me.style.left = '50%'; }
 
   /* Scroll: Panel-Zoom + Statement aufleuchten */
   var panel = document.getElementById('panel');
