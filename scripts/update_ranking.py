@@ -4,9 +4,11 @@
 Quelle: öffentliche Profil-Schnittstelle der WKF (liefert ein HTML-Fragment mit
 Rang, Punkten und Kämpfen). Die Zahlen werden an allen Stellen der Seite ersetzt
 (Texte in DE/EN/FR, Meta-Beschreibungen, Rang-Marker). Läuft täglich per GitHub
-Action (.github/workflows/ranking.yml). Schlägt etwas fehl, wird NICHTS verändert.
+Action (.github/workflows/ranking.yml). Weist wkf.net den
+Abruf ab (Bot-Schutz, überlastet), wird der Lauf ohne Fehler übersprungen.
+Schlägt etwas anderes fehl, wird NICHTS verändert und der Lauf meldet einen Fehler.
 """
-import datetime, html, json, pathlib, re, sys, time, urllib.request
+import datetime, html, json, pathlib, re, sys, time, urllib.error, urllib.request
 
 ATHLETE = "SUI02254"
 URL = f"https://www.wkf.net/api/Sportdata/athletes/profile/{ATHLETE}"
@@ -19,6 +21,19 @@ MONTHS = {
 }
 
 
+class Blocked(Exception):
+    """wkf.net lässt den automatischen Abruf gerade nicht zu (Bot-Schutz) oder ist überlastet."""
+
+
+def is_block_page(page):
+    return "<title>Establishing a secure connection" in page
+
+
+def skip(reason):
+    """Kein Fehler, also keine E-Mail von GitHub: Seite bleibt unverändert, nächster Versuch beim nächsten Lauf."""
+    print(f"::warning::WKF-Abgleich heute übersprungen, Webseite bleibt unverändert: {reason}")
+
+
 def fetch(url):
     last = None
     for i in range(4):
@@ -27,10 +42,21 @@ def fetch(url):
                 "User-Agent": "Mozilla/5.0 (compatible; erictimmer.ch ranking sync)",
                 "Accept": "text/html,*/*"})
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read().decode("utf-8", "replace")
+                page = r.read().decode("utf-8", "replace")
+            if is_block_page(page):
+                raise Blocked("Bot-Schutz von wkf.net")
+            return page
+        except Blocked:
+            raise
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 429):  # abgewiesen: nicht weiter anklopfen
+                raise Blocked(f"HTTP {e.code} ({url})") from e
+            last = e
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(5 * (i + 1))
+    if isinstance(last, urllib.error.HTTPError) and last.code in (502, 503, 504):
+        raise Blocked(f"HTTP {last.code} ({url})")
     raise SystemExit(f"WKF nicht erreichbar: {last}")
 
 
@@ -134,4 +160,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        main()
+    except Blocked as e:
+        skip(e)

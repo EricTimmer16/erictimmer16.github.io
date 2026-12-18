@@ -6,7 +6,8 @@ Zur Auswahl stehen: Karate 1 Series A, Karate 1 Premier League, Europameistersch
 Quelle: https://www.wkf.net/calendar (die Daten stehen schon im ausgelieferten HTML),
 Ort und genaues Datum kommen von der Detailseite jedes Turniers.
 Läuft täglich per GitHub Action (.github/workflows/calendar.yml).
-Schlägt etwas fehl oder sieht die Seite anders aus als erwartet, wird NICHTS verändert.
+Weist wkf.net den Abruf ab (Bot-Schutz, überlastet), wird der Lauf ohne Fehler übersprungen.
+Schlägt etwas anderes fehl oder sieht die Seite anders aus als erwartet, wird NICHTS verändert.
 
 Dazu kommen die Turniere der Swiss Karate Federation (Swiss Karate League, Schweizermeisterschaft)
 aus scripts/skf_events.json, alle mit «Ich bin am Start» (die SKF-Agenda ist nicht abrufbar, deshalb von Hand gepflegt).
@@ -14,7 +15,7 @@ aus scripts/skf_events.json, alle mit «Ich bin am Start» (die SKF-Agenda ist n
 Nur Turniere, bei denen Eric am Start ist, kommen in den Kalender: Turnier-Nummer (die Zahl in der WKF-Adresse nach «!/»)
 in scripts/eric_am_start.txt eintragen, eine pro Zeile.
 """
-import datetime, html, json, pathlib, re, sys, time, urllib.request
+import datetime, html, json, pathlib, re, sys, time, urllib.error, urllib.request
 
 BASE = "https://www.wkf.net"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -27,6 +28,19 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Augus
 MONTH_NO = {m: i for i, m in enumerate(MONTHS, 1)}
 
 
+class Blocked(Exception):
+    """wkf.net lässt den automatischen Abruf gerade nicht zu (Bot-Schutz) oder ist überlastet."""
+
+
+def is_block_page(page):
+    return "<title>Establishing a secure connection" in page
+
+
+def skip(reason):
+    """Kein Fehler, also keine E-Mail von GitHub: Seite bleibt unverändert, nächster Versuch beim nächsten Lauf."""
+    print(f"::warning::WKF-Abgleich heute übersprungen, Webseite bleibt unverändert: {reason}")
+
+
 def fetch(url):
     last = None
     for i in range(4):
@@ -35,10 +49,21 @@ def fetch(url):
                 "User-Agent": "Mozilla/5.0 (compatible; erictimmer.ch calendar sync)",
                 "Accept": "text/html,*/*"})
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read().decode("utf-8", "replace")
+                page = r.read().decode("utf-8", "replace")
+            if is_block_page(page):
+                raise Blocked("Bot-Schutz von wkf.net")
+            return page
+        except Blocked:
+            raise
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 429):  # abgewiesen: nicht weiter anklopfen
+                raise Blocked(f"HTTP {e.code} ({url})") from e
+            last = e
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(5 * (i + 1))
+    if isinstance(last, urllib.error.HTTPError) and last.code in (502, 503, 504):
+        raise Blocked(f"HTTP {last.code} ({url})")
     raise SystemExit(f"WKF nicht erreichbar ({url}): {last}")
 
 
@@ -209,4 +234,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Blocked as e:
+        skip(e)
