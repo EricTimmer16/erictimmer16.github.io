@@ -1201,7 +1201,7 @@
   /* Weltkarte im Kalender (Karte: assets/worldmap.json, Equal-Earth-Projektion, Natural Earth) */
   var MAP = null, mapReq = false, mapList = [], mapSel = null, mapZoomed = window.innerWidth < 700, mapVB = null, mapAnim = 0;
   var CITY = {
-    tbilisi: [41.72, 44.79], istanbul: [41.01, 28.98], rome: [41.9, 12.5], roma: [41.9, 12.5], marseille: [43.3, 5.37], tarragona: [41.12, 1.25],
+    tbilisi: [41.72, 44.79], bratislava: [48.15, 17.11], istanbul: [41.01, 28.98], rome: [41.9, 12.5], roma: [41.9, 12.5], marseille: [43.3, 5.37], tarragona: [41.12, 1.25],
     astana: [51.17, 71.43], rabat: [34.02, -6.83], amman: [31.95, 35.93], salzburg: [47.81, 13.04], tangier: [35.77, -5.8],
     'milano bergamo': [45.55, 9.4], milano: [45.46, 9.19], milan: [45.46, 9.19], bergamo: [45.7, 9.67], madrid: [40.42, -3.7], paris: [48.86, 2.35],
     budapest: [47.5, 19.04], baku: [40.41, 49.87], cairo: [30.04, 31.24], dubai: [25.2, 55.27], tokyo: [35.68, 139.69], 'kuala lumpur': [3.14, 101.69],
