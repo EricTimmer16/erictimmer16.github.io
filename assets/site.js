@@ -1687,6 +1687,32 @@
       }).catch(function () {});
   }
 
+  /* Reels im Bereich «Film» (Daten: assets/instagram.json → reels, neue Reels kommen automatisch über Behold).
+     Ohne Daten bleiben die Reels stehen, die im HTML stehen. */
+  var reelBox = document.querySelector('#film .reels'), reelData = null;
+  function renderReels() {
+    if (!reelBox || !reelData) return;
+    var play = '<span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>';
+    reelBox.innerHTML = '';
+    reelData.forEach(function (r) {
+      var a = document.createElement('a'); a.className = 'reel'; a.href = r.permalink; a.target = '_blank'; a.rel = 'noopener';
+      var im = document.createElement('img'); im.src = r.img; im.width = 416; im.height = 742; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async';
+      a.appendChild(im); a.insertAdjacentHTML('beforeend', play);
+      var k = document.createElement('span'); k.className = 'reel-k';
+      var dt = new Date((r.date || '') + 'T12:00:00');
+      k.textContent = isNaN(dt) ? '' : dt.toLocaleDateString(CAL_LOC[lang], { month: 'long', year: 'numeric' });
+      var h = document.createElement('span'); h.className = 'reel-h';
+      h.textContent = (r.title && (r.title[lang] || r.title.de)) || r.caption || 'Instagram';
+      a.appendChild(k); a.appendChild(h); reelBox.appendChild(a);
+    });
+  }
+  if (reelBox) {
+    fetch('assets/instagram.json?d=' + new Date().toISOString().slice(0, 10), { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { if (d && d.reels && d.reels.length >= 3) { reelData = d.reels.slice(0, 6); renderReels(); } })
+      .catch(function () {});
+  }
+
   /* Sprache wechseln */
   var metaDesc = document.querySelector('meta[name="description"]');
   var langBtns = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
@@ -1706,6 +1732,7 @@
     renderCal();
     renderNews();
     renderSkf();
+    renderReels();
     if (metaDesc) metaDesc.setAttribute('content', T('desc'));
     var pg = document.body.getAttribute('data-page');
     document.title = (pg ? tr(pg) + ' · ' : '') + 'Eric Timmer';
