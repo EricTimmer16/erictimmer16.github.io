@@ -114,6 +114,9 @@ def apply(text, rank, points, bouts, today):
         (r"\d[\d’.,\u202f]* Ranglistenpunkte · Stand [^<'\"]+?\d{4}", f"{num(points, 'de')} Ranglistenpunkte · Stand {de_m}"),
         (r"\d[\d’.,\u202f]* ranking points · as of [A-Za-z]+ \d{4}", f"{num(points, 'en')} ranking points · as of {en_m}"),
         (r"\d[\d’.,\u202f]* points au classement · (?:état|mise à jour :) [^'<\"]+?\d{4}", f"{num(points, 'fr')} points au classement · mise à jour : {fr_m}"),
+        # Zahlen-Kacheln auf der Startseite (Startwert im HTML, falls ranking.json nicht lädt)
+        (r'(<span class="cnt" data-k="rank">)\d+(</span>)', rf"\g<1>{rank}\g<2>"),
+        (r'(<span class="cnt" data-k="bouts">)\d+(</span>)', rf"\g<1>{bouts}\g<2>"),
         # Kämpfe
         (r'(data-to=")\d+(">)\d+(</span> (?:Kämpfe|bouts|combats))', rf"\g<1>{bouts}\g<2>{bouts}\g<3>"),
         # Fusszeile
