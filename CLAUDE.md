@@ -58,7 +58,7 @@ Wer einen deutschen Text ändert, muss den Schlüssel in `D` genau gleich änder
 | WKF-Weltrang | `assets/ranking.json` und Texte | `update_ranking.py` | täglich |
 | Turnierkalender | `assets/calendar.json` | `update_calendar.py` | täglich |
 | Medaillen und Resultate (karate.ch) | `assets/skf.json` | `update_skf.py` | täglich |
-| Instagram (über Behold) | `assets/instagram.json`, `images/instagram/` | `update_instagram.py` | stündlich |
+| Instagram (über Behold), auch Reels im Bereich «Film» | `assets/instagram.json`, `images/instagram/`, `images/reels/` | `update_instagram.py` | stündlich |
 
 - Diese Dateien nicht von Hand ändern, sie werden überschrieben.
 - `update_ranking.py` sucht feste Formulierungen wie «Nummer 50 der WKF-Weltrangliste» und ersetzt die Zahl in HTML, JS und CSS. Wer einen solchen Satz umformuliert, muss das Muster im Skript anpassen.
