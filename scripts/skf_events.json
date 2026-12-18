@@ -11,6 +11,15 @@
    "url": "https://www.sportdata.org/karate/set-online/veranstaltung_info_main.php?active_menu=calendar&vernr=10734"
   },
   {
+   "name": "47th Grand Prix Slovakia",
+   "city": "Bratislava, Slovakia",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "cat": "other",
+   "src": "sportdata",
+   "url": "https://www.sportdata.org/karate/set-online/veranstaltung_info_main.php?active_menu=calendar&vernr=11037"
+  },
+  {
    "name": "Schweizermeisterschaft Sursee",
    "city": "Sursee, Switzerland",
    "start": "2026-10-24",
