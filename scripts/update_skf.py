@@ -111,6 +111,16 @@ def parse(page):
     return d
 
 
+def sync_html(d):
+    """Startwert der Kachel «SKF-Goldmedaillen» auf der Startseite (gilt, falls skf.json nicht lädt)."""
+    p = ROOT / "index.html"
+    old = p.read_text(encoding="utf-8")
+    new = re.sub(r'(<span class="cnt" data-k="gold">)\d+(</span>)', rf"\g<1>{d['medals']['gold']}\g<2>", old)
+    if new != old:
+        p.write_text(new, encoding="utf-8")
+        print(f"Startseite: Goldmedaillen-Kachel auf {d['medals']['gold']} gesetzt")
+
+
 def main():
     if len(sys.argv) == 3 and sys.argv[1] == "--file":
         page = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
@@ -119,6 +129,7 @@ def main():
     d = parse(page)
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     keep = {k: v for k, v in old.items() if k != "checked"}
+    sync_html(d)
     if keep == d:
         print("SKF-Daten unverändert.")
         return

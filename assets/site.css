@@ -1297,7 +1297,7 @@ nav.top.open .nav-links a { letter-spacing: 0; }
 .btn { background: var(--red); color: #fff; border-radius: 2px; min-height: 50px; padding: 0 28px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; border: 1px solid transparent; }
 .btn-sm { min-height: 40px; padding: 0 18px; font-size: 11px; }
 .btn-o { background: transparent; color: var(--fg); border-color: color-mix(in srgb, var(--fg) 55%, transparent); }
-.btn-o:hover { border-color: var(--fg); filter: none; }
+.btn-o:hover { color: var(--fg); border-color: var(--fg); filter: none; }
 .band.contact .btn { background: #fff; color: #b00012; }
 .pill { border-radius: 2px; padding: 9px 16px; letter-spacing: .1em; }
 .lang, .lang button { border-radius: 2px; }
