@@ -1,6 +1,6 @@
 {
  "source": "https://www.wkf.net/calendar",
- "generated": "2026-11-12",
+ "generated": "2026-12-18",
  "events": [
   {
    "id": 459,
@@ -20,6 +20,17 @@
    "start": "2027-01-29",
    "end": "2027-01-31",
    "url": "https://www.wkf.net/karate-one/championship/!/449/2027-karate-one-premier-league-istanbul",
+   "eric": true
+  },
+  {
+   "id": 820270212,
+   "cat": "other",
+   "name": "47th Grand Prix Slovakia",
+   "city": "Bratislava, Slovakia",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "url": "https://www.sportdata.org/karate/set-online/veranstaltung_info_main.php?active_menu=calendar&vernr=11037",
+   "src": "sportdata",
    "eric": true
   },
   {
