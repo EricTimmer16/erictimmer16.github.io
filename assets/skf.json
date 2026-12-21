@@ -5,7 +5,7 @@
   "Disziplin": "KUMITE",
   "Kaderstufe": "Elite",
   "Swiss Olympic Card": "Elite - Bronze",
-  "Kaderjahre": "2023 – 2026",
+  "Kaderjahre": "2023 – 2027",
   "Kategorie": "Männer",
   "Förderpool": "Förderpool C",
   "Dan-Grad": "1. Dan Shotokan"
@@ -488,6 +488,10 @@
  ],
  "history": [
   {
+   "year": 2027,
+   "meta": "KUMITE · Elite · Swiss Olympic Card Elite - Bronze"
+  },
+  {
    "year": 2026,
    "meta": "KUMITE · Elite · Swiss Olympic Card Elite - Bronze"
   },
@@ -505,5 +509,5 @@
   }
  ],
  "dan": "1. Dan Shotokan",
- "checked": "2026-12-11"
+ "checked": "2026-12-21"
 }
