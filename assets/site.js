@@ -97,6 +97,7 @@
     "Präzision statt Kraft.": ["Precision over power.", "La précision avant la force."],
     "Ich bin Eric, Karateka aus Sisseln. Viertelfinal an der Europameisterschaft 2026, Nummer 50 der Welt. Mein nächstes Ziel: <b>die Top 32</b>.": ["I’m Eric, a karateka from Sisseln. Quarter-finalist at the 2026 European Championships, world number 50. My next goal: <b>the top 32</b>.", "Je suis Eric, karatéka de Sisseln. Quart de finale aux Championnats d’Europe 2026, numéro 50 mondial. Mon prochain objectif : <b>le top 32</b>."],
     "Highlights ansehen": ["See the highlights", "Voir les temps forts"],
+    "Alle Partner ansehen": ["See all partners", "Voir tous les partenaires"],
     "Partner werden": ["Become a partner", "Devenir partenaire"],
     "Film": ["Film", "Film"],
     "Mein Weg.<br><span class=\"red\">In Bewegung.</span>": ["My journey.<br><span class=\"red\">In motion.</span>", "Mon parcours.<br><span class=\"red\">En mouvement.</span>"],
@@ -1897,3 +1898,19 @@
   });
 })();
 
+/* Partner-Band auf der Startseite: Logos verdoppeln, damit das Band ohne Sprung endlos läuft */
+(function () {
+  var view = document.querySelector('.pl-view'), group = view && view.querySelector('.pl-group');
+  if (!group || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  function start() {
+    [].forEach.call(group.querySelectorAll('img'), function (i) { i.loading = 'eager'; });
+    var copy = group.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    [].forEach.call(copy.querySelectorAll('a'), function (a) { a.tabIndex = -1; });
+    group.parentNode.appendChild(copy);
+    view.classList.add('run');
+  }
+  if (!('IntersectionObserver' in window)) { start(); return; }
+  var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: '600px 0px' });
+  io.observe(view);
+})();
