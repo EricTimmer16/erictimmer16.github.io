@@ -742,8 +742,11 @@
     nuSoon: { de: "Nächster Start", en: "Next competition", fr: "Prochaine compétition" },
     nuNow: { de: "Jetzt am Start", en: "Competing now", fr: "En compétition" },
     nuNone: { de: "Die nächsten Turniere folgen bald.", en: "My next competitions will be announced soon.", fr: "Mes prochaines compétitions seront bientôt annoncées." },
-    nuDay: { de: "Tag bis zum Start", en: "day to go", fr: "jour avant le départ" },
-    nuDays: { de: "Tage bis zum Start", en: "days to go", fr: "jours avant le départ" },
+    cdDay: { de: "Tag", en: "Day", fr: "Jour" },
+    cdDays: { de: "Tage", en: "Days", fr: "Jours" },
+    cdH: { de: "Std.", en: "Hrs", fr: "H" },
+    cdM: { de: "Min.", en: "Min", fr: "Min" },
+    cdS: { de: "Sek.", en: "Sec", fr: "Sec" },
     nuInfo: { de: "Zum Turnier", en: "Tournament info", fr: "Infos du tournoi" },
     liveBtn: { de: "Livestream", en: "Live stream", fr: "Diffusion en direct" },
     liveNow: { de: "Jetzt live schauen", en: "Watch live now", fr: "Regarder en direct" },
@@ -1383,17 +1386,56 @@
   function liveUrl(e) { if (!e || e.src) return null; return (e.cat === 'premier-league' || e.cat === 'wm') ? LIVE_EV : LIVE_YT; }
   function isoToday() { var t = new Date(); return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
   function nextEric() { var d = isoToday(), best = null; (CAL || []).forEach(function (e) { if (e.eric && e.end >= d && (!best || e.start < best.start)) best = e; }); return best; }
+  /* Countdown bis zum ersten Turniertag (00:00 Uhr, weil der Kalender keine Startzeiten kennt): im Startbild (#herocd) und
+     auf der Karte «Nächster Start» (#nextup). Nach dem letzten Turniertag springt er von selbst zum nächsten Turnier. */
+  var cdTimer = 0, cdDay = '';
+  function cdEl(target) {
+    var w = calEl('div', 'cd'); w.setAttribute('role', 'timer'); w.setAttribute('aria-live', 'off'); w.setAttribute('data-cd', target.getTime());
+    for (var i = 0; i < 4; i++) { var u = calEl('span', 'cd-u'); u.appendChild(calEl('b')); u.appendChild(document.createTextNode(' ')); u.appendChild(calEl('small')); w.appendChild(u); }
+    cdFill(w);
+    return w;
+  }
+  function cdFill(w) {
+    var target = new Date(+w.getAttribute('data-cd')), now = new Date();
+    /* Ganze Kalendertage zählen, damit die Zeitumstellung keine Stunde verschiebt */
+    var days = Math.round((target - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5) - 1;
+    var next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1), s = Math.max(0, Math.ceil((next - now) / 1000));
+    if (s >= 86400) { s -= 86400; days++; }
+    var v = [Math.max(0, days), Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60], l = [days === 1 ? 'cdDay' : 'cdDays', 'cdH', 'cdM', 'cdS'];
+    Array.prototype.forEach.call(w.children, function (u, i) {
+      u.firstChild.textContent = i ? ('0' + v[i]).slice(-2) : v[i];
+      u.lastChild.textContent = T(l[i]);
+    });
+  }
+  function cdTick() {
+    if (cdDay !== isoToday()) { renderCal(); return; }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-cd]'), cdFill);
+  }
+  function renderHeroCd() {
+    var box = document.getElementById('herocd'); if (!box) return;
+    var e = nextEric();
+    box.hidden = !e && (!!CAL || calFail);
+    if (!e) return;
+    var now = e.start <= isoToday(), k = calEl('span', 'hcd-k');
+    box.innerHTML = '';
+    if (now) k.appendChild(calEl('i', 'live-dot'));
+    k.appendChild(document.createTextNode(T(now ? 'nuNow' : 'nuSoon')));
+    box.appendChild(k);
+    if (!now) box.appendChild(cdEl(calDate(e.start)));
+    box.appendChild(calEl('span', 'hcd-n', evName(e)));
+    box.classList.add('on');
+  }
   function renderNextUp() {
+    cdDay = isoToday();
+    renderHeroCd();
+    if (!cdTimer && document.getElementById('nextup')) cdTimer = setInterval(cdTick, 1000);
     var box = document.getElementById('nextup'); if (!box) return;
     box.innerHTML = '';
     var e = nextEric();
     if (!e) { box.appendChild(calEl('div', 'fc-k', T('nuSoon'))); box.appendChild(calEl('h3', '', T('nuNone'))); return; }
-    var a = calDate(e.start), b = calDate(e.end), t = calDate(isoToday()), now = e.start <= isoToday();
+    var a = calDate(e.start), b = calDate(e.end), now = e.start <= isoToday();
     var k = calEl('div', 'fc-k'); if (now) k.appendChild(calEl('i', 'live-dot')); k.appendChild(document.createTextNode(T(now ? 'nuNow' : 'nuSoon'))); box.appendChild(k);
-    var days = Math.round((a - t) / 864e5);
-    var cd = calEl('div', 'fc-cd');
-    if (now) cd.textContent = 'LIVE'; else { cd.textContent = days; cd.appendChild(calEl('small', '', T(days === 1 ? 'nuDay' : 'nuDays'))); }
-    box.appendChild(cd);
+    box.appendChild(now ? calEl('div', 'fc-cd', 'LIVE') : cdEl(a));
     box.appendChild(calEl('h3', '', evName(e)));
     box.appendChild(calEl('p', '', (e.city ? evCity(e) + ' · ' : '') + calRange(a, b)));
     var bt = calEl('div', 'fc-btns');
