@@ -1909,6 +1909,8 @@
     [].forEach.call(copy.querySelectorAll('a'), function (a) { a.tabIndex = -1; });
     group.parentNode.appendChild(copy);
     view.classList.add('run');
+    /* Nach Maus- oder Fingerklick Fokus lösen, damit das Band bei der Rückkehr weiterläuft */
+    view.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && e.detail) a.blur(); });
   }
   if (!('IntersectionObserver' in window)) { start(); return; }
   var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: '600px 0px' });

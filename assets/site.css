@@ -1500,6 +1500,8 @@ a.reel:hover { text-decoration: none; color: #fff; }
 @media (prefers-reduced-motion: no-preference) {
   .pl-view.run { overflow: hidden; }
   .pl-view.run .pl-track { animation: slRun 60s linear infinite; will-change: transform; }
-  .pl-view.run:hover .pl-track, .pl-view.run:focus-within .pl-track { animation-play-state: paused; }
+  /* nur Tastatur-Fokus hält an: nach einem Mausklick bliebe das Band sonst stehen */
+  .pl-view.run:has(:focus-visible) .pl-track { animation-play-state: paused; }
+  @media (hover: hover) and (pointer: fine) { .pl-view.run:hover .pl-track { animation-play-state: paused; } }
 }
 @media (prefers-reduced-motion: reduce) { .pl, .pl:hover { transition: none; transform: none; } }
